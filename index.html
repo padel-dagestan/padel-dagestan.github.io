@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Падел в Дагестане</title>
+<link rel="icon" type="image/png" href="img/icon.png">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Падел в Дагестане: забронируйте корт на свою компанию или присоединитесь к игре. Опыт не нужен.">
+<meta property="og:type" content="website"><meta property="og:locale" content="ru_RU"><meta property="og:site_name" content="Падел в Дагестане"><meta property="og:url" content="https://padel-dagestan.github.io/">
+<meta property="og:title" content="Падел в Дагестане"><meta property="og:description" content="Пример сайта: цены, календарь игр, турниры и бронь корта онлайн.">
+<meta property="og:image" content="https://padel-dagestan.github.io/img/og.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="fonts.css">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{--milk:#f7f1e6;--beige:#efe7d8;--card:#fffaf1;--tint:#f4ecdc;--tint2:#ebe0ca;--l2:#cdbfa4;color-scheme:dark;--l:#e3d9c6;--g:#525c7e;--leaf:8px 60px 8px 60px;--leafs:6px 20px 6px 20px}
+body{margin:0;background:#05070f;color:#fff;font:400 18px/1.45 "Sofia Sans",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid #d6f23a;outline-offset:3px}
+.hero{--h:max(100svh,49vw,600px);--H:max(var(--h),56.25vw);--D:clamp(0px,var(--H) - var(--h),3.6vw);position:relative;height:var(--h);overflow:hidden;display:flex;flex-direction:column;padding:28px clamp(20px,4vw,64px) 32px;isolation:isolate}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture{z-index:-3;inset:auto 0 0;height:var(--H);transform:translateY(var(--D))}
+.hero picture img{object-fit:cover;object-position:60% 100%}
+.hero .peaks{z-index:-1;inset:auto 0 0;height:var(--H)}.hero .peaks img{height:45%;object-position:60% 0}
+.on{opacity:0}
+.lit .on{opacity:1}
+.start .on{animation:lamp 1.5s .9s both}
+@keyframes lamp{0%{opacity:0}6%{opacity:.75}11%{opacity:.08}30%{opacity:.12}35%{opacity:.85}41%{opacity:.35}58%{opacity:.45}100%{opacity:1}}
+h1{pointer-events:none;--y:calc(var(--h) - var(--H)*.692 + var(--D));--s:min((100vw - 2*clamp(20px,4vw,64px))/6.2,(var(--y) - 92px)/.7);position:absolute;z-index:-2;inset:calc(var(--y) - var(--s)*.35) 0 auto;margin:0;text-align:center;font:italic 800 var(--s)/0 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em;white-space:nowrap}
+.foot{margin-top:auto;max-width:400px}
+.foot p{margin:0 0 22px;font-size:20px;text-wrap:pretty}
+.row{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:var(--leafs);background:#d6f23a;color:#0a1030;font-weight:600;font-size:18px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#fff}
+.sw{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0;border:0;background:none;color:#fff;font:600 17px "Sofia Sans",sans-serif;cursor:pointer}
+.sw i{width:52px;height:30px;border-radius:15px;background:#ffffff40;position:relative;transition:background .25s}
+.sw i::after{content:"";position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .25s}
+.sw[aria-checked=true] i{background:#1f55ff}.sw[aria-checked=true] i::after{transform:translateX(22px)}
+@media(max-width:760px){
+ .hero{padding:14px 20px 22px}
+ .hero{--h:max(100svh,177vw);--H:max(100svh,190vw);--D:0px}
+ .hero::after{content:"";position:absolute;inset:auto 0 0;height:230px;background:linear-gradient(#05070f00,#05070fd9 48%,#05070f);z-index:-1}
+ .hero picture img{object-position:50% 100%}.hero .peaks img{object-position:50% 0}
+ h1{--y:calc(var(--h) - var(--H)*.637);--s:min(24.8vw,(var(--y) - 74px)/1.55)}
+ h1 span{display:block;position:relative;top:calc(var(--s)*-.86);height:0}h1 span+span{top:0}
+ .foot{max-width:none}.foot p{font-size:18px;margin-bottom:14px;max-width:330px}
+ .row{flex-wrap:nowrap;justify-content:space-between;gap:12px}.btn{padding:0 22px}
+}
+@media(prefers-reduced-motion:reduce){.start .on{animation:none;opacity:1}}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+main>section,.last,footer{padding:clamp(72px,8vw,128px) clamp(20px,4vw,64px)}
+.in{max-width:1320px;margin:auto}
+h2{margin:0;font:italic 800 clamp(60px,8.6vw,136px)/.84 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.01em;text-wrap:balance}
+h3{margin:0;font-size:22px;line-height:1.25;font-weight:600}
+.h{font:italic 800 clamp(38px,4vw,60px)/.92 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase}
+p{margin:0;text-wrap:pretty}
+.white{background:var(--milk);color:#0a1030}.pale{background:var(--beige);color:#0a1030}.night{background:#070c24}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:16px clamp(28px,5vw,90px);align-items:end;margin-bottom:clamp(28px,3.4vw,48px)}
+.hd p{font-size:19px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:22px}
+.ar{display:flex;gap:8px;flex:none}
+.ar button{width:48px;height:48px;border:1px solid currentColor;border-radius:var(--leafs);background:none;color:inherit;padding:0;cursor:pointer;display:grid;place-items:center}
+.ar svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ar button:hover{background:#0b3ad6;color:#fff;border-color:#0b3ad6}
+.eg{display:inline-block;padding:5px 12px;border-radius:4px 12px 4px 12px;background:#d6f23a;color:#0a1030;font-size:15px;font-weight:600;line-height:1.3}
+.pf{position:relative;isolation:isolate}
+.pf::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,#061a66 0 5.4px,#061a6600 6.2px) 0 0/26px 26px,radial-gradient(circle,#061a66 0 5.4px,#061a6600 6.2px) 13px 13px/26px 26px;-webkit-mask:var(--m,linear-gradient(110deg,#0000 34%,#000));mask:var(--m,linear-gradient(110deg,#0000 34%,#000))}
+header{position:fixed;inset:0 0 auto;z-index:20;height:72px;display:flex;align-items:center;gap:24px;padding:0 clamp(20px,4vw,64px);font-weight:600;font-size:17px;transition:background .25s}
+header a{text-decoration:none}
+.logo{margin-right:auto;display:flex;align-items:center;min-height:48px}.logo img{height:50px;width:auto;display:block}
+header nav{display:flex;gap:clamp(14px,1.6vw,26px)}
+header nav a{display:flex;align-items:center;min-height:44px;white-space:nowrap}
+header nav a:hover,header nav a.cur{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.hb{min-height:46px;padding:0 20px;font-size:17px}
+#menu{display:none;min-height:44px;padding:0 16px;border:1.5px solid currentColor;border-radius:var(--leafs);background:none;color:inherit;font:600 16px "Sofia Sans",sans-serif;cursor:pointer}
+header.s{background:#0a2391}
+body:not(.dv) header:not(.s) .hb,body:not(.dv) header:not(.s) nav a[href="#igra"]{display:none}
+body{overflow-x:clip}
+@media(max-width:389px){.quick a{font-size:16px;padding-inline:6px;white-space:nowrap}}
+.hero .sw{position:absolute;right:clamp(20px,4vw,64px);bottom:118px;padding:0 16px;border-radius:24px;background:#05070fb3}
+.hero .foot{max-width:none}.hero .foot p{max-width:400px}@media(min-width:1000px){.hero{--W:520px}.hero{--up:clamp(0px,var(--h) - 100svh,90px);padding-bottom:calc(32px + var(--up))}.hero .foot{width:var(--W)}.hero .sw{right:auto;left:calc(clamp(20px,4vw,64px) + var(--W));transform:translateX(-100%);bottom:calc(98px + var(--up));padding:0;background:none}}@media(min-width:1000px) and (max-height:760px){.hero .sw{background:#05070fb3;padding:0 14px}}
+.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.quick a{display:flex;align-items:center;justify-content:center;min-height:58px;padding:6px 10px;border-radius:var(--leafs);background:#07103ccc;box-shadow:inset 0 0 0 1px #ffffff73;color:#fff;font-size:17px;font-weight:600;line-height:1.15;text-align:center;text-decoration:none;transition:background .15s,color .15s}
+.quick a:hover{background:#fff;color:#0a1030}.quick a:first-child{background:#d6f23a;color:#0a1030;box-shadow:none}.quick a:first-child:hover{background:#fff}
+.ph{position:relative;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate;border-radius:var(--leaf);background:var(--cb,#050a24);color:#fff;text-decoration:none;padding:26px 30px}
+.ph img{position:absolute;inset:0 0 auto;width:100%;height:var(--ih,74%);transform-origin:50% 0;object-fit:cover;z-index:-2;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(transparent calc(var(--ih,74%) - 42%),var(--cb,#050a24) var(--ih,74%))}
+a.ph:hover img{transform:scale(1.04)}
+.ph h3{font:italic 800 clamp(34px,3vw,44px)/.92 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase}
+.ph p{margin-top:8px;font-size:17px;line-height:1.35;max-width:36ch}
+.ph b{margin-top:16px;padding-top:13px;border-top:1px solid #ffffff59;color:#d6f23a;font-size:17px;font-weight:600}
+.ph .eg{position:absolute;top:18px;right:34px}
+.say{max-width:1010px;margin:0 auto clamp(64px,7vw,108px);text-align:center}
+.say p{margin:24px auto 0;max-width:680px;font-size:clamp(19px,1.6vw,22px)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*max(clamp(20px,4vw,64px),(100vw - 1320px)/2));padding-inline:max(clamp(20px,4vw,64px),(100vw - 1320px)/2);scroll-padding-inline:max(clamp(20px,4vw,64px),(100vw - 1320px)/2)}
+.rail::-webkit-scrollbar{display:none}.rail>*{flex:none;scroll-snap-align:start}
+#rail1 .ph{width:clamp(268px,25vw,350px);height:clamp(400px,36vw,480px)}#rail1 .ph:first-child{width:min(84vw,690px)}
+#rail1 .ph{--ih:84%}#rail1 .ph:first-child{--ih:81%;background:#071346}#rail1 .ph:first-child::after{background:linear-gradient(#07134600 74%,#071346 81%)}
+
+.do{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ph .kr{object-position:100% 0}.ph .kt{object-position:50% 0}
+.do .ph{--cb:#020b2b;--ih:100%;min-height:0;height:440px}.do .ph::after{background:linear-gradient(#020b2b00 48%,#020b2b99 78%)}.do .ph:nth-child(1),.do .ph:nth-child(2){grid-column:span 2}
+#pravila{background:#0b3ad6}
+.rules{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,4vw,64px);align-items:end}
+.rules h2{margin-bottom:26px;font-size:clamp(56px,6.2vw,98px)}
+.tabs{display:grid}
+.tabs button{display:block;width:100%;text-align:left;padding:18px 0;border:0;border-top:1px solid #ffffff59;background:none;color:#fff;font:inherit;cursor:pointer}
+.tabs button:last-child{border-bottom:1px solid #ffffff59}
+.tabs b{display:block;font-size:24px;font-weight:600;line-height:1.3}
+.tabs span{display:none;margin-top:8px;max-width:44ch}
+.tabs [aria-selected=true] span{display:block}
+.tabs [aria-selected=true] b{color:#d6f23a}
+.tabs button:hover b{color:#d6f23a}
+.court{position:relative;aspect-ratio:2/1;border-radius:var(--leaf);overflow:hidden;background:#0b3ad6 url(img/court.webp) center/103.63%}
+.court svg{position:absolute;inset:0;width:100%;height:100%}
+.court g{opacity:0;transition:opacity .35s}.court g.v{opacity:1}
+.court .w{stroke:#d6f23a;stroke-width:.13;fill:none;stroke-linecap:round}
+.court .d{stroke-dasharray:.05 .34}
+.court .p{fill:#fff}.court .q{fill:#0a1030}.court .b{fill:#d6f23a}
+.court text{font:italic 800 3.4px "Sofia Sans Extra Condensed",sans-serif;fill:#fff;text-anchor:middle}
+#ceny{position:absolute;margin-top:-40px}
+.cal{--g:#525c7e;background:var(--card);border-radius:var(--leaf);padding:clamp(16px,2.4vw,36px)}
+.dts{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:20px 0;padding:2px}.dts::-webkit-scrollbar{display:none}
+.dts button{flex:1 0 76px;display:grid;justify-items:center;padding:10px 4px;border:1px solid var(--l);border-radius:12px;background:none;color:#0a1030;font:400 15px/1.25 "Sofia Sans",sans-serif;cursor:pointer}
+.dts b{font-size:25px;line-height:1.15;font-weight:600}.dts small{font-size:15px;color:var(--g)}
+.dts button:hover,.chips button:hover,.sl button:hover:not(:disabled){border-color:#0b3ad6}
+.dts [aria-pressed=true]{background:#0a1030;border-color:#0a1030;color:#fff}.dts [aria-pressed=true] small{color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:clamp(20px,2.6vw,40px)}.two[hidden]{display:none}
+.opt{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border:1px solid var(--l);border-radius:10px;background:none;color:#0a1030;font:600 16px "Sofia Sans",sans-serif;white-space:nowrap;cursor:pointer}
+.chips [aria-pressed=true]{border-color:#0b3ad6;box-shadow:inset 0 0 0 1px #0b3ad6;color:#0b3ad6}
+.ctt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.ctt button{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 14px;padding:16px 20px;border:1px solid var(--l);border-radius:12px;background:none;color:#0a1030;font:400 16px/1.25 "Sofia Sans",sans-serif;text-align:left;cursor:pointer}
+.ctt .h{font-size:clamp(28px,2.4vw,36px);line-height:1}.ctt small{font-size:16px;color:var(--g)}.ctt button:hover{border-color:#0b3ad6}
+.ctt [aria-pressed=true]{border-color:#0b3ad6;box-shadow:inset 0 0 0 1px #0b3ad6;color:#0b3ad6}
+.bn{display:grid;grid-template-columns:128px minmax(0,1fr);gap:10px 24px;align-items:center;padding:16px 0;border-top:1px solid var(--l);font-variant-numeric:tabular-nums}
+.bn p{margin:0}.bn p span{display:block;font-size:16px;color:var(--g)}.bn p b{font-size:28px;line-height:1.15;font-weight:700;white-space:nowrap}
+.bn div{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:8px}.bn i{grid-column:1/-1;font-style:normal;color:var(--g)}
+.sl button{min-height:50px;padding:0 4px;border:1px solid var(--l);border-radius:12px;background:none;color:#0a1030;font:600 19px/1 "Sofia Sans",sans-serif;cursor:pointer;font-variant-numeric:tabular-nums}
+.sl :disabled{background:var(--tint);border-color:transparent;cursor:default;color:#6b7391;text-decoration:line-through;font-weight:400}
+.sl [aria-pressed=true]{background:#d6f23a;border-color:#d6f23a}
+.pn{margin:0 0 0 auto;align-self:center;font-size:16px;color:var(--g)}@media(max-width:760px){.pn{margin:0}}
+.tp{font-size:22px;font-weight:700;color:#d6f23a}
+.sum{display:flex;flex-direction:column;padding:24px;border-radius:12px 40px 12px 40px;background:#0a1030;color:#fff}
+.sum small{font-size:16px;color:#c9d3f7}.sum h3{margin-top:4px}.sum .h{margin:10px 0 18px;color:#d6f23a;font-size:clamp(52px,5vw,72px)}
+.sum dl{margin:0 0 20px}.sum dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid #ffffff40}.sum dd{margin:0;font-weight:600;white-space:nowrap}
+.sum .btn{margin-top:auto}.ok{font-size:15px;line-height:1.35}.sum .ok{margin-top:12px;color:#c9d3f7}
+.prc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.prc article{padding:clamp(22px,2.8vw,40px);border-radius:var(--leaf);background:var(--card)}
+.prc small{display:block;margin-top:6px;font-size:17px;color:var(--g)}.prc h3{margin:0}
+.prc dl{margin:clamp(18px,2vw,28px) 0 0;font-variant-numeric:tabular-nums}.prc dl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-top:1px solid var(--l)}
+.prc dt{font-size:19px}.prc dd{margin:0;font-size:clamp(26px,2.4vw,34px);line-height:1.1;font-weight:700;white-space:nowrap}
+.prc article{display:flex;flex-direction:column}.prc article>p{margin:0;padding-top:14px;border-top:1px solid var(--l);font-size:17px;color:var(--g)}.prc ul{margin:auto 0 0;padding:28px 0 0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}.prc li{padding:8px 14px;border-radius:10px;background:var(--tint2);font-size:17px}.prc li:first-child{width:100%;padding:0;background:none}.prc li b{font-weight:600}
+.pgo{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}.pgo p{margin:0;font-size:17px;color:var(--g)}
+@media(max-width:760px){.prc{grid-template-columns:minmax(0,1fr)}.pgo .btn{width:100%}}
+.fi{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.fi button{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border:1px solid #ffffff40;border-radius:10px;background:none;color:#fff;font:600 16px "Sofia Sans",sans-serif;cursor:pointer}.fi button:hover{border-color:#d6f23a}.fi [aria-pressed=true]{background:#fffaf1;border-color:#fffaf1;color:#0a1030}
+.kal i{flex:none;width:11px;height:11px;border-radius:50%}.fi i{width:11px;height:11px;border-radius:50%}
+#igra i.g{background:#d6f23a}#igra i.l{background:#5b8cff}#igra i.t{background:#fff;border-radius:2px;transform:rotate(45deg) scale(.86)}
+.fi [aria-pressed=true] i,.day i,.dg [aria-pressed=true] i{box-shadow:0 0 0 1.5px #0a1030}
+.kal{display:grid;gap:22px}
+.mh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-bottom:22px}.mh .fi{margin:0}.mn{display:flex;align-items:center;gap:10px}
+.mn .h{min-width:270px;text-align:center;font-size:46px;line-height:1}.td{min-height:44px;margin-left:8px;padding:0 18px;border:1px solid #ffffff40;border-radius:10px;background:none;color:#fff;font:600 16px "Sofia Sans",sans-serif;cursor:pointer}.td:hover{border-color:#d6f23a}
+.ar1{flex:none;width:48px;height:48px;padding:0;border:1px solid #ffffff66;border-radius:50%;background:none;color:#fff;cursor:pointer}.ar1:hover{border-color:#d6f23a;color:#d6f23a}.ar1:disabled{opacity:.3;pointer-events:none}.ar1 svg{width:22px;height:22px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2}
+.evl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;min-height:176px}
+.wd,.dg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.wd{margin-bottom:8px;color:#c9d3f7;font-size:16px}.wd span{padding-left:12px}
+.dg>*{min-height:88px;padding:9px 12px;border:1px solid #ffffff24;border-radius:12px;color:#fff;font:400 16px/1.3 "Sofia Sans",sans-serif;text-align:left}
+.dg button{display:flex;flex-direction:column;align-items:flex-start;background:#0d1b52;cursor:pointer}.dg button:hover{border-color:#d6f23a}
+.dg b{display:flex;align-items:baseline;gap:7px;margin-bottom:5px;font-size:21px;font-weight:600;font-variant-numeric:tabular-nums}.dg small{font-size:15px;font-weight:400;color:#c9d3f7}
+.dg span{display:flex;align-items:center;gap:7px}.dg em{font-style:normal;font-size:15px;white-space:nowrap}.dg .far{background:none}.dg .dp{align-items:flex-start;border-color:#ffffff14}.dg .dp b{font-weight:400;color:#8d97b8}
+.dg [aria-pressed=true]{background:#d6f23a;border-color:#d6f23a;color:#0a1030}.dg [aria-pressed=true] small{color:#0a1030}
+.day{padding:24px;border-radius:12px 48px 12px 48px;background:var(--card);color:#0a1030}
+.dh{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:14px;padding-bottom:16px}.dh h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px}.dh small{font:400 17px/1.2 "Sofia Sans",sans-serif;color:var(--g)}.dh .h{font-size:42px;line-height:1}
+.dh button{width:44px;height:44px;padding:0;border:1px solid var(--l);border-radius:50%;background:none;color:#0a1030;cursor:pointer}.dh button:hover{border-color:#0b3ad6;color:#0b3ad6}.dh :disabled{opacity:.3;pointer-events:none}.dh svg{width:20px;height:20px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:2}
+.ev1{display:grid;grid-template-columns:62px minmax(0,1fr);grid-template-rows:1fr auto;gap:4px 14px;padding:16px 18px 18px;border:1px solid var(--l);border-radius:12px}
+.tm{font-size:21px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}.tm small{display:block;font-size:15px;font-weight:400;color:var(--g)}
+.ev1 h4{display:flex;align-items:center;gap:9px;margin:0;font:600 20px/1.25 "Sofia Sans",sans-serif}.ev1 p{margin:3px 0 0;font-size:16px;color:var(--g)}
+.ps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:8px;font-size:16px;color:var(--g)}.ps span{margin-left:6px;white-space:nowrap}@media(max-width:380px){.ps span{margin:0}}.ps u{flex:none;width:20px;height:20px;border-radius:50%;border:2px dashed #8d97b8}.ps .f{border:0;background:#0b3ad6}
+.ev1 .btn,.no1 .btn{min-height:46px;background:#0a1030;color:#fff;font-size:17px}.ev1 .btn:hover,.no1 .btn:hover{background:#0b3ad6}.ev1 .btn{grid-column:2;justify-self:start;padding:0 22px;margin-top:8px}.ev1 .ok{grid-column:2}.ev1 .ok:empty{display:none}
+.no1{grid-column:1/-1;display:grid;align-content:center;justify-items:start;gap:4px;padding:20px 22px;border:1px dashed #b9a988;border-radius:12px}.no1 b{font-size:20px;font-weight:600}.no1 p{margin:0 0 12px;color:var(--g);font-size:17px}.no1 .btn{border:0;font-family:"Sofia Sans",sans-serif;font-weight:600;padding:8px 24px;cursor:pointer}
+.exn{margin:20px 0 0}
+.ex{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--l);font-size:15px;color:var(--g)}
+@media(max-width:1080px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:1080px){.evl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){}
+@media(max-width:760px){
+.cal{border-radius:16px;margin-inline:-8px;padding:14px}
+.fi{gap:6px;margin-bottom:16px}.fi button{padding:0 12px;gap:7px}.wd,.dg{gap:4px}.wd span{padding:0;text-align:center}
+.dg>*{min-height:52px;padding:5px 2px;border-radius:9px}.dg button{flex-flow:row wrap;justify-content:center;align-content:center;gap:2px 4px}.dg b{width:100%;justify-content:center;margin:0;font-size:19px}.dg small{display:none}.dg em{display:none}.dg span{justify-content:center}.dg i{width:8px!important;height:8px!important}.dg .dp{align-items:center}
+.kal{gap:16px}.gr{order:-1}.day{padding:18px 14px}.dh{gap:8px;padding-bottom:14px}.dh h3{display:block;text-align:center}.dh small{display:block}.dh .h{font-size:36px}.evl{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}.ev1{padding:16px 2px;border-width:1px 0 0;border-radius:0}.no1{padding:18px 16px}.no1 .btn{width:100%;padding:8px 10px}
+.mh{gap:14px;margin-bottom:16px}.mn{width:100%;gap:6px}.mn .h{flex:1;min-width:0;font-size:29px;white-space:nowrap}.ar1{width:44px;height:44px}.td{margin:0;padding:0 12px}@media(max-width:380px){.mn{flex-wrap:wrap}.td{width:100%}}
+.dts{margin:14px -14px;padding:2px 14px}
+.dts button{flex-basis:70px}.opt .chips{width:100%;gap:6px}.opt .chips button{flex:1 1 auto;padding:0 8px;font-size:15px}
+.ctt{gap:8px}.ctt button{padding:14px 12px}.ctt .h{font-size:25px}.bn{grid-template-columns:minmax(0,1fr)}.bn p{display:flex;justify-content:space-between;align-items:baseline}.bn p b{font-size:24px}.bn div{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.sl button{font-size:18px}
+
+}
+
+.big{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px 60px;margin-bottom:clamp(28px,3.4vw,48px)}
+.big h2{font-size:clamp(74px,13.6vw,216px);line-height:.76}.big p{max-width:330px;font-size:19px}
+.fmt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fmt{margin-bottom:clamp(48px,6vw,88px)}
+.fmt .ph{--cb:#020f3d;--ih:100%;aspect-ratio:.95}.fmt .ph img{object-position:50% 0}
+.fmt .ph::after{background:linear-gradient(#020f3d00 50%,#020f3d8c 78%)}
+.grp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,80px);margin:16px 0 clamp(64px,7vw,104px);padding:clamp(26px,3.6vw,52px);border-radius:var(--leaf);background:#d6f23a;color:#0a1030}
+.grp>div:first-child{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:24px}
+.grp p{margin-top:14px;font-size:19px;max-width:34ch}.grp .btn{background:#0a1030;color:#fff}.grp .btn:hover{background:#0b3ad6}
+.grp .eg{background:#0a1030;color:#fff;margin-bottom:14px}
+.grp li{display:grid;grid-template-columns:44px 66px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:13px 0;border-top:1px solid #0a103059;font-size:18px;font-variant-numeric:tabular-nums}
+.grp li:first-child{border:0}.grp ul{list-style:none;margin:0;padding:0;align-self:center}.grp li b{font-weight:600}
+.tt{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.coach{width:clamp(256px,22.6vw,310px);border-radius:var(--leaf);overflow:hidden;background:var(--card);color:#0a1030;display:flex;flex-direction:column}
+.coach img{width:100%;aspect-ratio:4/4.7;object-fit:cover;display:block}
+.nof{--m:linear-gradient(200deg,#000,#0000 62%);display:flex;align-items:flex-end;aspect-ratio:4/4.7;padding:22px;background:linear-gradient(200deg,#0b3ad6,#0a2391);color:#fff;font:600 17px/1.25 "Sofia Sans",sans-serif}.nof::after{content:"";position:absolute;inset:14px;border:1.5px dashed #ffffff80;border-radius:4px 34px 4px 34px}.nof span{max-width:150px;padding:0 0 8px 10px}
+.coach>div{padding:18px 22px 24px}.coach small{display:block;margin-top:2px;font-size:16px;color:#0b3ad6}
+.coach details{margin:14px 0 16px;border-block:1px solid var(--l)}.coach summary{min-height:46px;font-size:16px;padding:0}.coach summary::after{font-size:30px;color:#0b3ad6}.coach details p{padding:0 0 14px;font-size:16px;color:var(--g)}
+.coach .btn{width:100%;min-height:48px;background:#0b3ad6;color:#fff;font-size:17px}.coach .btn:hover{background:#0a1030}
+.cupz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:0!important}
+.nx{background:#0b3ad6;padding:clamp(72px,8vw,128px) clamp(20px,4vw,64px);padding-left:max(clamp(20px,4vw,64px),(100vw - 1320px)/2);display:flex;flex-direction:column;align-items:flex-start;gap:clamp(48px,7vw,110px)}
+.nx h2{font-size:clamp(66px,9.4vw,150px)}
+#next span{font-weight:600;font-size:19px}#next b{display:block;margin:8px 0 10px;font:italic 800 clamp(44px,4.6vw,70px)/.9 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase;color:#d6f23a}
+#next p{margin-bottom:24px;font-size:19px;max-width:30ch}
+.rs{background:var(--milk);color:#0a1030;padding:clamp(64px,8vw,128px) clamp(20px,4vw,64px);padding-right:max(clamp(20px,4vw,64px),(100vw - 1320px)/2);align-self:center}
+.nx h2+p{margin-top:18px;font-size:19px;max-width:34ch}
+.rs>h3{margin-bottom:18px}
+#results summary span{display:block}#results summary small{display:block;font-size:16px;font-weight:400;margin-top:3px;color:var(--g)}
+ol{list-style:none;margin:0 0 16px;padding:0}
+ol li{display:grid;grid-template-columns:clamp(58px,7vw,104px) minmax(0,1fr);align-items:center;gap:12px;padding:16px 0;border-top:1px solid var(--l);font-size:clamp(19px,1.5vw,22px);font-weight:600;line-height:1.3}
+ol i{font:italic 800 clamp(72px,7.6vw,118px)/.74 "Sofia Sans Extra Condensed",sans-serif;color:#0a1030}ol li:first-child i{color:#0b3ad6}
+.rs a{color:#0b3ad6}
+#next b+.btn{margin-top:22px}#coaches{scroll-margin-top:96px}
+.lg{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;padding-top:18px;border-top:1px solid #ffffff2e}.lg a{color:#cdd6f5;font-size:15px;padding:9px 0;text-decoration:none}.lg a:hover,.lg button:hover{color:#d6f23a}.lg button{padding:9px 0;border:0;background:none;color:#cdd6f5;font:400 15px/1.5 "Sofia Sans",sans-serif;text-align:left;cursor:pointer}
+.ck-w{position:fixed;right:24px;bottom:24px;z-index:30;width:min(430px,calc(100vw - 48px));padding:24px 26px 26px;border-radius:var(--leaf);background:var(--card);color:#0a1030;box-shadow:0 18px 60px #02061f73}.ck-w[hidden]{display:none}
+.ck-w h2{font-size:34px;line-height:1}.ck-w p{margin:10px 0 18px;font-size:17px;line-height:1.4}.ck-w p a{color:#0b3ad6;white-space:nowrap}
+.ck-w div{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ck-w .btn{min-height:50px;padding:0 10px;border:0;font:600 18px "Sofia Sans",sans-serif;cursor:pointer;background:#0a1030;color:#fff}.ck-w .btn:hover{background:#0b3ad6}
+.ex a{color:inherit;text-underline-offset:3px}
+body.dv>main,body.dv>.hero,body.dv>.last,body.dv .fl{display:none!important}
+body.dv header{background:#0a2391}#docs{padding-inline:clamp(20px,4vw,64px);background:var(--milk);color:#0a1030}.dw{display:grid;grid-template-columns:270px minmax(0,1fr);gap:clamp(32px,6vw,100px);padding-block:clamp(110px,10vw,150px) clamp(60px,7vw,110px)}
+.dn{position:sticky;top:104px;align-self:start;display:flex;flex-direction:column}.dn a{padding:12px 0;border-top:1px solid var(--l);color:#0a1030;text-decoration:none;font-size:17px;line-height:1.3}.dn a:hover{color:#0b3ad6}.dn a.sh{color:#0b3ad6;font-weight:600}.dn .bk{border:0;font-weight:600}.dn .bk::before{content:"← "}
+.dt{max-width:780px;min-width:0}.dt article{display:none}.dt article.sh{display:block}.pj{margin:0 0 34px;padding:16px 20px;border-radius:var(--leafs);background:#d6f23a;font-size:17px}
+.dt h1{position:static;inset:auto;transform:none;color:#0a1030;text-align:left;width:auto;letter-spacing:0;text-shadow:none;display:block;pointer-events:auto;margin:0 0 26px;font:italic 800 clamp(44px,5.4vw,78px)/.92 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase;text-wrap:balance}.dt h2{margin:38px 0 10px;font:600 23px/1.25 "Sofia Sans",sans-serif;text-transform:none;letter-spacing:0}
+.dt p{margin:0 0 12px;font-size:18px;line-height:1.55;max-width:none}.dt .dd{color:var(--g)}.dt .pj{margin-bottom:34px}.dt ul,.dt ol{list-style:disc;margin:0 0 14px;padding-left:22px}.dt ol{list-style:decimal}.dt ol li{display:list-item;border:0;padding:0;font-weight:400}.dt li,.dt ol li{margin:7px 0;font-size:18px;line-height:1.5}.dt article a{color:#0b3ad6;text-underline-offset:3px}
+.dt i,.dt ol li i{font:inherit;font-style:normal;color:inherit}.dt i.no,.dt dd.no span,.dt mark{background:#fbe27a;color:#0a1030;padding:1px 7px;border-radius:5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dt .dl{list-style:none;padding:0;margin:0}.dt .dl li{margin:0;border-top:1px solid var(--l)}.dl a{display:block;padding:18px 0;text-decoration:none}.dl b{display:block;font-size:20px;font-weight:600}.dl span{color:#3b4467;font-size:17px}
+.rq{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:0 20px;margin:0}.rq dt,.rq dd{margin:0;padding:11px 0;border-top:1px solid var(--l);font-size:17px}.rq dt{color:var(--g)}
+.tw{overflow-x:auto;margin:6px 0 18px}.tw table{border-collapse:collapse;width:100%;min-width:620px}.tw th,.tw td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--l);font-size:16px;line-height:1.4}.tw th{font-weight:600;color:var(--g)}
+.fm{padding:clamp(20px,3vw,34px);border-radius:var(--leaf);background:var(--card);border:1px solid var(--l)}.fm u{text-decoration:none;border-bottom:1px solid #0a1030;color:var(--g);padding:0 10px}.fm .ck{list-style:none;padding:0}.ck li{position:relative;padding-left:34px}.ck li::before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border:1.5px solid #0a1030;border-radius:4px}
+.kl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,4.4vw,76px);align-items:center}.kl h2{font-size:clamp(50px,6.6vw,104px)}.kl p{margin:20px 0 28px;font-size:clamp(19px,1.45vw,21px);max-width:40ch}
+.fo{position:relative;margin:0;overflow:hidden;border-radius:var(--leaf);background:#07080d;color:#fff}
+.fo img{width:100%;height:auto;display:block}
+.fo figcaption{position:relative;margin-top:-86px;padding:86px clamp(20px,2.4vw,34px) clamp(22px,2.2vw,32px);background:linear-gradient(#07080d00,#07080d 84px)}
+.fo .h{font-size:clamp(38px,3.7vw,58px);line-height:.95}.fo small{display:block;margin-top:6px;font-size:17px;color:#d6f23a;font-weight:600}
+.fo q{display:block;margin-top:16px;padding-top:16px;border-top:1px solid #ffffff40;font-size:clamp(18px,1.4vw,21px);line-height:1.4;quotes:"«" "»"}
+.fo .no{display:inline-block;padding:4px 12px;border:1.5px dashed #ffffff8c;border-radius:4px 14px 4px 14px;color:#fff}.fo q.no{display:block;padding:14px 16px;quotes:none;color:#dfe5fb}
+.fo .eg{position:absolute;z-index:1;top:18px;right:18px}@media(max-width:760px){.fo .eg{top:41vw;right:14px;max-width:92px;text-align:center}}
+.pls img{width:100%;max-width:420px;height:auto;display:block;margin-top:12px;border-radius:var(--leafs)}
+.btn.bl{background:#0b3ad6;color:#fff}.btn.bl:hover{background:#0a2391}.btn.ln{background:none;color:#0a1030;box-shadow:inset 0 0 0 1.5px #0a1030}.btn.ln:hover{background:#0a1030;color:#fff}
+.kf{list-style:none;margin:clamp(30px,3.6vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,48px)}.kf li{border-top:2px solid #0b3ad6;padding-top:16px}.kf b{display:block;font:italic 800 clamp(32px,2.9vw,44px)/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;color:#0b3ad6}.kf span{display:block;margin-top:6px;font-size:18px}
+#soob{padding:clamp(56px,6vw,96px) 0;background:var(--milk);color:#0a1030}
+.club{width:min(100% - 40px,1360px);margin:0 auto;border-radius:var(--leaf);overflow:hidden;background:#0b3ad6;color:#fff}
+.clt{position:relative;display:flex;align-items:center;min-height:clamp(400px,33vw,480px);background:#081a63}
+.clt img{position:absolute;right:0;top:0;width:74%;height:100%;object-fit:cover;object-position:50% 70%;-webkit-mask:linear-gradient(90deg,#0000,#000 34%);mask:linear-gradient(90deg,#0000,#000 34%)}
+.clt>div{position:relative;width:44%;padding:40px 0 40px clamp(28px,4vw,60px)}.clt h2{font-size:clamp(50px,6.2vw,96px)}.clt p{margin:16px 0 26px;font-size:19px;max-width:min(30ch,28vw)}
+.own{padding:clamp(30px,3.6vw,54px) clamp(20px,4vw,60px);--m:linear-gradient(110deg,#0000 58%,#000)}
+.own h3{margin:0;font:italic 800 clamp(40px,4vw,62px)/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}.own p{margin:12px 0 24px;font-size:19px;max-width:56ch}
+.soc{display:flex;flex-wrap:wrap;gap:10px}.soc>*{min-height:54px;padding:0 26px;border:0;border-radius:var(--leafs);background:#fff;color:#0a1030;font:600 18px "Sofia Sans",sans-serif;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;transition:background .2s}.soc>:hover{background:#d6f23a}
+.own .soon{margin:16px 0 0}.own .soon:empty{display:none}.soon a{color:#d6f23a}
+.btns{display:flex;flex-wrap:wrap;gap:10px}.btn.ol{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}.btn.ol:hover{background:#fff;color:#0a1030}
+.eh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px 40px;margin-bottom:clamp(26px,3vw,44px)}
+.ev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ev a{display:grid;grid-template-columns:44% minmax(0,1fr);height:clamp(320px,27vw,400px);border-radius:var(--leaf);overflow:hidden;background:#0a2391;color:#fff;text-decoration:none;transition:background .25s}.ev a:hover{background:#0b3ad6}
+.ev i{overflow:hidden}.ev img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}.ev a:hover img{transform:scale(1.04)}
+.ev div{display:flex;flex-direction:column;padding:clamp(20px,2.1vw,32px)}.ev h3{font:italic 800 clamp(34px,3.3vw,50px)/.94 "Sofia Sans Extra Condensed",Impact,sans-serif;text-transform:uppercase}.ev p{margin-top:12px;font-size:18px;line-height:1.4}.ev b{margin-top:auto;padding-top:14px;border-top:1px solid #ffffff59;color:#d6f23a;font-size:17px;font-weight:600}
+#gde{overflow:hidden}
+.mapz{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:center}
+.mapz>div:first-child{position:relative;z-index:1}
+.mapz h2+p{margin:20px 0 30px;font-size:19px;max-width:36ch}
+.pls button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center;width:100%;padding:17px 0;border:0;border-top:1px solid #ffffff40;background:none;color:#fff;font:400 17px/1.35 "Sofia Sans",sans-serif;text-align:left;cursor:pointer}
+.pls .h{font-size:clamp(34px,3vw,46px)}.pls small{font-size:16px;color:#c9d3f7}.pls span:last-child{grid-column:1/-1;color:#c9d3f7;display:none}.pls [aria-pressed=true] span:last-child{display:block}.pls [aria-pressed=true] .h,.pls button:hover .h{color:#d6f23a}
+.pls{border-bottom:1px solid #ffffff40;margin-bottom:28px}
+.map{position:relative;margin:-60px -90px -60px -40px;aspect-ratio:983/1206}.map>img{width:100%;height:100%;display:block}
+.pin{position:absolute;width:0;height:0}.pin::before{content:"";position:absolute;left:-9px;top:-9px;width:18px;height:18px;border-radius:50%;background:#d6f23a;box-shadow:0 0 0 3px #070c24}
+.pin span{position:absolute;left:20px;top:-15px;white-space:nowrap;padding:3px 11px;border-radius:4px 11px 4px 11px;background:#070c24;color:#fff;font-size:16px;font-weight:600}
+.pin.v span{background:#d6f23a;color:#0a1030}.pin.l span{left:auto;right:20px}
+.pin.z::before{width:110px;height:58px;left:-55px;top:-29px;border-radius:50%;background:none;box-shadow:none;border:2.5px dashed #d6f23a;transform:rotate(24deg)}.pin.z span{left:auto;right:60px}
+.sea{position:absolute;color:#7f92d8;font-size:17px;font-style:italic}
+details{border-top:1px solid var(--l)}details:last-child{border-bottom:1px solid var(--l)}
+summary{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:72px;padding:14px 0;font-size:21px;font-weight:600;line-height:1.3;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font:800 44px/.6 "Sofia Sans Extra Condensed",sans-serif;color:#0b3ad6}details[open]>summary::after{content:"–"}
+details p{padding:0 48px 24px 0;max-width:62ch;color:#3b4467}
+.lr{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,64px)}.lr>div:first-child{align-self:start;position:sticky;top:104px}
+.lr>div:first-child p{margin:18px 0 24px;font-size:19px;max-width:28ch}.lr .btn{background:#0b3ad6;color:#fff}.lr .btn:hover{background:#0a1030}
+.press a{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) auto;gap:6px 32px;align-items:baseline;padding:24px 0;border-top:1px solid var(--l2);color:inherit;text-decoration:none}.press a:last-child{border-bottom:1px solid var(--l2)}
+.press p{font-size:16px;color:#4a5478}.press h3{font-size:clamp(21px,2vw,28px)}.press b{color:#0b3ad6;font-weight:600}.press a:hover h3{color:#0b3ad6}
+#pressa h2{margin-bottom:clamp(26px,3vw,44px)}
+.last{display:flex;align-items:center;background:linear-gradient(#070c2400 78%,#070c24),#05070f url(img/final.webp) 100% 32%/cover;min-height:clamp(440px,45vw,860px)}.last .in{width:100%}
+.last h2{margin:0 0 26px}.last p{font-size:22px;margin-bottom:26px}
+footer{background:#070c24;padding-block:56px 40px!important}
+.fg{display:grid;grid-template-columns:minmax(0,1.7fr) repeat(3,minmax(0,1fr));gap:44px 40px}
+.fg img{width:min(100%,230px);height:auto;display:block}.fg p{margin:18px 0 0;color:#cdd6f5}
+.fn h3{font-size:17px;color:#d6f23a;margin-bottom:8px}
+.fn a:not(.btn),.fn span{display:block;padding:7px 0;color:#fff;text-decoration:none}.fn a:not(.btn):hover{text-decoration:underline;text-underline-offset:5px}
+.fn .h{font-size:40px;color:#fff;margin-bottom:16px}
+
+footer small{grid-column:1/-1;margin-top:-30px;font-size:15px;color:#97a3cf}
+.fl{display:none}
+@media(max-width:1260px){.fmt .ph{aspect-ratio:.8}header nav{display:none}#menu{display:block}
+header nav.o{display:flex;position:fixed;inset:72px 0 auto;flex-direction:column;gap:0;padding:8px clamp(20px,4vw,64px) 24px;background:#0a2391;max-height:calc(100svh - 72px);overflow:auto}
+header nav.o a{min-height:52px;font-size:20px;border-bottom:1px solid #ffffff33}}
+@media(max-width:1080px){
+.do{grid-template-columns:repeat(2,minmax(0,1fr))}.do .ph:nth-child(1),.do .ph:nth-child(2){grid-column:span 1}
+.fmt{grid-template-columns:repeat(2,minmax(0,1fr))}.rules{grid-template-columns:minmax(0,1fr)}
+
+.fg{grid-template-columns:repeat(3,minmax(0,1fr))}.fg>div:first-child{grid-column:1/-1}.lg{justify-content:flex-start}}
+@media(max-width:900px){
+.dw,.hd,.cupz,.mapz,.lr,.kl{grid-template-columns:minmax(0,1fr)}.lr>div:first-child{position:static}
+
+.nx,.rs{padding-inline:clamp(20px,4vw,64px)}.map{margin:-20px -20px -30px}.mapz>.map{order:-1}
+.ev{grid-template-columns:minmax(0,1fr)}.ev a{height:auto;min-height:230px;grid-template-columns:38% minmax(0,1fr)}.ev i{position:relative}.ev img{position:absolute;inset:0}.ev p{font-size:17px;margin-bottom:16px}
+.press a{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1080px){.fmt .ph{aspect-ratio:.9}}
+@media(max-width:374px){main .fmt .ph{aspect-ratio:auto;height:390px}main .do .ph{aspect-ratio:auto;height:286px}main .do .ph:nth-child(1),main .do .ph:nth-child(2){aspect-ratio:auto;height:350px}}
+@media(max-width:760px){
+:root{--leaf:6px 40px 6px 40px}
+header{height:60px;padding:0 20px}header nav.o{inset:60px 0 auto;max-height:calc(100svh - 60px)}.logo img{height:42px}header .hb{display:none}
+.hero .sw{position:static;align-self:flex-start;margin-top:auto;min-height:44px;margin-bottom:12px;padding:0 14px 0 8px}
+.hero .foot{margin-top:0}.hero .foot p{font-size:17px;line-height:1.35;margin-bottom:12px;padding-left:2px}@media(max-height:779px){.hero .foot p{margin-bottom:10px}.hero .sw{margin-bottom:4px}}.quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.quick a{min-height:50px;font-size:16px}
+.do{gap:10px}.do .ph{height:auto;aspect-ratio:.6;padding:16px 18px}.do .ph p{display:none}.do .ph b{font-size:16px;margin-top:10px;padding-top:10px}.do .ph h3{font-size:clamp(27px,7.6vw,31px)}.do .ph:nth-child(1),.do .ph:nth-child(2){grid-column:1/-1}.do .ph:nth-child(1),.do .ph:nth-child(2){aspect-ratio:1}.do .ph:nth-child(1) p,.do .ph:nth-child(2) p{display:block}
+.fmt{grid-template-columns:minmax(0,1fr);gap:10px}.fmt .ph{padding:20px 22px;aspect-ratio:.87}
+#rail1 .ph{height:420px;width:74vw}#rail1 .ph:first-child{width:84vw}#rail1 .ph:first-child img{object-position:62% 0}
+.grp li{grid-template-columns:32px 54px minmax(0,1fr);gap:2px 10px}.grp li span:last-child{grid-column:3}
+.court{margin-inline:-8px}.top{align-items:end}
+.kf{grid-template-columns:minmax(0,1fr);gap:22px}.kl .btn{width:100%}.clt{display:block;min-height:0;padding-top:62vw}.clt img{width:100%;height:72vw;object-position:47% 50%;-webkit-mask:linear-gradient(#000 70%,#0000);mask:linear-gradient(#000 70%,#0000)}.clt>div{width:auto;padding:0 20px 30px}.clt p{max-width:none}.soc{display:grid;grid-template-columns:1fr 1fr}.soc>*{padding:0 8px;font-size:17px}.ev{gap:12px}.ev div{padding:18px 16px 16px}.ev h3{font-size:clamp(28px,8vw,34px)}.ev p{margin-top:8px;font-size:16px}.ev b{font-size:16px;line-height:1.25}.clt h2{line-height:1}.clt .btn,.lr .btn,.grp .btn{width:100%}
+@media(max-width:560px){.last{align-items:flex-start;min-height:161vw;padding-top:52px;background:#05070f url(img/final-tall.webp) 50% 100%/100% auto no-repeat}.last .in{margin-block:0}.last h2{margin-bottom:20px}}
+.fl{display:flex;position:fixed;left:16px;right:16px;bottom:14px;z-index:9;transform:translateY(90px);transition:transform .3s}.fl.v{transform:none}.ck-w{left:12px;right:12px;bottom:12px;width:auto;padding:18px 20px 20px}.ck-w h2{font-size:28px}.ck-w p{margin:8px 0 14px;font-size:16px}body.ckq .fl{visibility:hidden}
+.fg{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.fn:nth-child(4){grid-column:1/-1}.lg{flex-direction:column}footer small{margin-top:-12px}footer{padding-bottom:48px!important}
+.pin span{font-size:14px;padding:2px 8px}.pin.z::before{width:70px;height:38px;left:-35px;top:-19px}.pin.z span{right:38px}.sea{font-size:14px}
+}
+@media(max-width:380px){#chips button{font-size:14px;gap:4px;padding:0 4px}.ev a{padding-inline:8px}.ev .tag{font-size:13px;padding-inline:6px;white-space:nowrap}}
+@media(max-width:900px){.dw{gap:26px;grid-template-columns:minmax(0,1fr);padding-top:92px}.dn{position:static;flex-flow:row wrap;gap:0 20px}.dn a{border:0;padding:8px 0;font-size:16px}.dn a.sh{text-decoration:underline;text-underline-offset:5px}.dn .bk{width:100%}.tw table,.tw tbody,.tw tr,.tw td{display:block;min-width:0}.tw thead{display:none}.tw tr{border-top:1px solid var(--l);padding:14px 0}.tw td{border:0;padding:3px 0}.tw td:first-child{font-weight:600;font-size:18px}.tw td:nth-child(n+2)::before{color:var(--g)}.tw td:nth-child(2)::before{content:"Данные: "}.tw td:nth-child(3)::before{content:"Основание: "}.tw td:nth-child(4)::before{content:"Хранится: "}}
+@media(max-width:480px){.rq{grid-template-columns:minmax(0,1fr)}.rq dd{border:0;padding-top:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl,.court g,.ph img{transition:none}}
+#panel{min-height:100svh;padding:0 clamp(16px,3vw,48px) 60px;background:var(--milk);color:#0a1030;color-scheme:light;font-variant-numeric:tabular-nums}
+body.adm>:not(#panel):not(script){display:none!important}
+#panel h3,#panel p{margin:0}#panel button,#panel input,#panel select{font-family:"Sofia Sans",sans-serif}
+.a-in{max-width:1320px;margin:auto}
+.a-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;padding:20px 0 16px;border-bottom:1px solid var(--l)}
+.a-top .h{font-size:clamp(34px,3vw,46px);line-height:1}.a-top a{margin-left:auto;padding:10px 0;font-weight:600;text-underline-offset:5px}
+.a-tabs{display:flex;gap:8px}
+#panel .a-b{min-height:44px;padding:0 18px;border:1px solid var(--l2);border-radius:10px;background:none;color:#0a1030;font-size:16px;font-weight:600;cursor:pointer}
+#panel .a-b:hover{border-color:#0b3ad6;color:#0b3ad6}#panel .a-b[aria-pressed=true]{background:#0a1030;border-color:#0a1030;color:#fff}
+#panel .a-b.p{background:#0b3ad6;border-color:#0b3ad6;color:#fff}#panel .a-b.p:hover{background:#0a2391}#panel .a-b.r{color:#a8201a}#panel .a-b.r:hover{border-color:#a8201a}
+.a-note{padding:14px 0 0;font-size:16px;color:var(--g)}
+.a-day{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin-bottom:14px}.a-day .h{font-size:clamp(34px,3vw,46px);line-height:1}
+.a-day label{display:flex;align-items:center;gap:10px;margin-left:auto;font-size:16px;color:var(--g)}
+.a-st{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:16px;font-size:17px}.a-st b{font-weight:700}
+.a-two{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.a-g{display:grid;grid-template-columns:54px repeat(2,minmax(0,1fr));grid-template-rows:auto repeat(32,27px);gap:0 8px;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--l)}
+.a-g .c{padding:0 4px 12px;font-weight:600;font-size:18px;line-height:1.2}.a-g .t{font-size:15px;color:var(--g);line-height:1;padding-top:3px}
+.a-g button{min-width:0;margin:1px 0;padding:6px 12px;border:1px solid var(--l);border-radius:8px;background:none;color:#0a1030;font-size:16px;line-height:1.25;text-align:left;cursor:pointer;overflow:hidden}
+.a-g .f{color:#8b7f68;text-align:center;font-size:20px;border-style:dashed;border-color:var(--l2)}.a-g .f:hover{border-color:#0b3ad6;color:#0b3ad6;background:#0b3ad60d}.a-g .past{opacity:.5}
+.a-g .k b,.a-g .k span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.a-g .k b{font-weight:600}.a-g .k span{font-size:15px}
+.a-g .book{background:#0b3ad6;border-color:#0b3ad6;color:#fff}.a-g .new{background:#d6f23a;border-color:#8a9c14}.a-g .a-ev{background:#0a1030;border-color:#0a1030;color:#fff}.a-g .a-ev span{color:#d6f23a}
+.a-g .close{background:repeating-linear-gradient(135deg,var(--tint2) 0 8px,var(--tint) 8px 16px);border-color:var(--l2)}.a-g .k:hover{filter:brightness(1.12)}
+.a-r{display:grid;gap:12px}.a-r h3,.a-p h3,#a-f h3{font:600 22px/1.25 "Sofia Sans",sans-serif}
+.a-q{display:grid;gap:3px;padding:16px;border-radius:12px;background:var(--card);border:1px solid var(--l);font-size:17px}.a-q small{font-size:15px;color:var(--g)}.a-q div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.a-e{padding:16px;border:1px dashed var(--l2);border-radius:12px;font-size:16px;color:var(--g)}
+.a-lg{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:14px;font-size:15px;color:var(--g)}.a-lg span{display:flex;align-items:center;gap:8px}.a-lg i{width:16px;height:16px;border-radius:4px}
+.a-ps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:900px;margin-top:18px}.a-p{padding:20px;border-radius:16px;background:var(--card);border:1px solid var(--l)}.a-p label{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;font-size:17px}.a-p input{width:120px;text-align:right}
+#panel input:not([type=checkbox]),#panel select{min-height:46px;padding:0 12px;border:1px solid #8b7f68;border-radius:10px;background:#fff;color:#0a1030;font-size:17px}
+#a-f{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:22px;border:0;border-radius:16px;background:var(--milk);color:#0a1030}#a-f::backdrop{background:#070c24b3}
+#a-f form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}#a-f form>*{grid-column:1/-1}#a-f form>.half{grid-column:auto}#a-f [hidden]{display:none!important}
+#a-f label{display:grid;gap:5px;font-size:16px;color:var(--g)}#a-f label.ch{display:flex;align-items:center;gap:10px;min-height:44px;color:#0a1030;font-size:17px}#a-f .ch input{width:22px;height:22px;accent-color:#0b3ad6}#a-f input:not([type=checkbox]),#a-f select{width:100%}
+.a-h{display:flex;align-items:center;justify-content:space-between;gap:12px}.a-k{display:flex;flex-wrap:wrap;gap:6px}#panel .a-k .a-b{padding:0 13px}.a-x{display:flex;flex-wrap:wrap;gap:8px}
+#panel .a-er{color:#a8201a;font-weight:600}.a-er:empty{display:none}.a-sum{font-size:18px;font-weight:600}
+@media(max-width:1000px){.a-two{grid-template-columns:minmax(0,1fr)}.a-two>.a-r{order:-1}}
+@media(max-width:760px){.a-top a{margin-left:0}.a-tabs{order:3;width:100%}.a-tabs .a-b{flex:1}.a-day label{margin:0;width:100%}.a-day input{flex:1}.a-g{margin-inline:-8px;padding:10px;gap:0 5px;grid-template-columns:44px repeat(2,minmax(0,1fr))}.a-g button{padding:5px 8px;font-size:15px}.a-g .c{font-size:16px}#a-f form>.half:has([name=date],[name=court]){grid-column:1/-1}#a-f input:not([type=checkbox]),#a-f select{padding:0 6px!important;font-size:16px!important}.a-ps{grid-template-columns:minmax(0,1fr)}}
+.foto{--W:520px}.hero.foto picture{height:100%;transform:none}.hero.foto picture img{object-position:100% 0}
+.foto .ttl{margin-top:clamp(84px,21svh,230px)}.foto h1{position:static;pointer-events:auto;text-align:left;font-size:min(12.6vw,27svh);line-height:.82;margin:0 0 clamp(14px,2.4svh,26px) -.02em}.foto h1 span{display:block}
+.foto .ttl p{margin:0;font-size:19px;color:#dfe5f7}.foto .ttl b{color:#fff}
+.kst{width:100%;height:auto;border-radius:var(--leaf,40px 0 40px 0);display:block}
+@media(max-width:760px){.hero.foto{--h:max(100svh,640px);padding-top:0}.hero.foto::after{height:46%;background:linear-gradient(#05070f00,#05070fb8 46%,#05070f 82%)}.hero.foto picture img{object-position:50% 0}
+.foto .ttl{margin-top:auto}.foto h1{font-size:min(23.6vw,15.5svh);margin-bottom:10px}.foto h1 span,.foto h1 span+span{top:0;height:auto}.foto .ttl p{font-size:15.5px;line-height:1.3;margin-bottom:12px}.hero.foto .foot p{margin-bottom:14px}}
+.nl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,2.4vw,40px);margin-top:clamp(28px,3vw,44px)}.nl h3{margin:0 0 6px;font:italic 800 clamp(28px,2.3vw,36px)/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;color:#0b3ad6}.nl ul{list-style:none;margin:0;padding:0}.nl li{padding:13px 0;border-bottom:1px solid #0b123024;font-size:19px;line-height:1.35}.nl li:last-child{border:0}
+@media(max-width:420px){.nl{gap:0 18px}.nl li{font-size:17px;padding:11px 0}}
+#intro{position:fixed;inset:0;z-index:1000;background:#05070f url(img/udar-pk.webp) center/cover;transition:opacity .5s ease-out;touch-action:none;cursor:pointer}
+@media(orientation:portrait){#intro{background-image:url(img/udar-tel.webp)}}#intro video{width:100%;height:100%;object-fit:cover;display:block}#intro.off{opacity:0;pointer-events:none}
+@keyframes flash{from{filter:brightness(2.6)}}.flash picture{animation:flash .7s ease-out}
+</style></head><body>
+<script id="intro-js">
+(()=>{const c=navigator.connection||{},hero=()=>document.getElementById('hero');let busy=false,left=0,gone=false,away=false;
+if(location.hash.startsWith('#doc-')||matchMedia('(prefers-reduced-motion:reduce)').matches||c.saveData||/2g$/.test(c.effectiveType||''))return;
+if(!location.hash)history.scrollRestoration='manual';
+const run=()=>{if(busy||document.body.classList.contains('dv'))return;busy=true;
+const d=document.createElement('div'),v=document.createElement('video');d.id='intro';d.setAttribute('aria-hidden','true');
+v.muted=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.preload='auto';
+v.src=matchMedia('(orientation:portrait)').matches?'video/udar-tel.mp4':'video/udar-pk2.mp4';d.append(v);document.body.prepend(d);
+let done=false,started=false,tries=0;
+const end=flash=>{if(done)return;done=true;clearTimeout(t);clearTimeout(t2);removeEventListener('keydown',skip);
+const h=hero();if(h){h.classList.remove('start','flash');h.classList.add('lit');document.getElementById('sw')?.setAttribute('aria-checked','true');if(flash===true){void h.offsetWidth;h.classList.add('flash')}}
+d.classList.add('off');setTimeout(()=>{d.remove();busy=false},600)},skip=()=>end();
+const t=setTimeout(()=>{if(!started)end()},3500),t2=setTimeout(end,8000);
+v.addEventListener('playing',()=>{started=true},{once:true});v.addEventListener('ended',()=>end(true));v.addEventListener('error',skip);
+d.addEventListener('pointerdown',e=>e.preventDefault());d.addEventListener('click',skip);addEventListener('keydown',skip);
+const go=()=>{const p=v.play();if(p)p.catch(()=>{if(!done&&tries++<3)setTimeout(go,250);else end()})};go()};
+const again=()=>{scrollTo({top:0,behavior:'instant'});run()};
+if(!document.hidden)run();else gone=true;
+document.addEventListener('click',e=>{if(e.target.closest('a[target=_blank]'))away=true},true);
+document.addEventListener('visibilitychange',()=>{if(document.hidden){left=Date.now();return}
+if(gone){gone=false;run()}else if(!away&&Date.now()-left>3000&&scrollY<innerHeight/2)again();away=false});
+addEventListener('pageshow',e=>{if(e.persisted)again()});
+let hid=false;new IntersectionObserver(a=>{const e=a[a.length-1];if(!e.isIntersecting)hid=true;else if(hid){hid=false;if(!document.hidden)again()}}).observe(document.documentElement)})()
+</script>
+<header id="top"><a class="logo" href="#hero"><img src="img/logo.webp" alt="Федерация падела Дагестана" width="190" height="50"></a><nav id="nav"><a href="#klub">О клубе</a><a href="#igra">Календарь</a><a href="#pravila">Правила</a><a href="#ceny">Цены</a><a href="#trener">С тренером</a><a href="#turniry">Турниры</a><a href="#gde">Где играть</a><a href="#voprosy">Вопросы</a></nav><a class="btn hb" data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener">Забронировать корт</a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Меню</button></header>
+<section class="hero foto" id="hero">
+<picture><source media="(max-width:760px)" srcset="img/foto-tel.webp"><img src="img/foto-pk.webp" alt="Ислам Махачев с ракеткой на корте клуба Pound4Padel"></picture>
+<div class="ttl"><h1><span>Падел в</span> <span>Дагестане</span></h1><p><b>Ислам Махачев</b>, президент Федерации падела Дагестана</p></div>
+<div class="foot">
+<p>Там, где игра становится дружбой.</p>
+<div class="quick"><a data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener">Забронировать корт</a><a href="#igra">Найти игру</a></div>
+</div>
+</section>
+
+<main>
+<section class="pale" id="klub"><div class="in">
+<div class="kl"><div><h2>Приходите налегке</h2><div class="nl"><div><h3>Есть в клубе</h3><ul><li>Ракетки и мячи, они входят в цену корта</li><li>Раздевалки</li><li>Парковка</li></ul></div><div><h3>С собой</h3><ul><li>Сменная спортивная обувь</li><li>Удобная одежда</li><li>Полотенце</li></ul></div></div></div>
+<img class="kst" src="img/stela.webp" alt="Синяя стела клуба Pound4Padel с надписью «1-й падел центр в Дагестане»" width="1300" height="867"></div>
+</div></section>
+
+<section class="white" id="chem"><div class="in">
+<div class="say"><h2>Сюда можно всем</h2><p>Выберите, с чего начать.</p></div>
+<div class="do">
+<a class="ph" data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener"><img src="img/d-arch.webp" alt="" loading="lazy"><h3>С друзьями</h3><p>Берите корт, когда удобно всей компании.</p><b>Выбрать время</b></a>
+<a class="ph" href="#igra"><img class="kr" src="img/k-skameika.webp" alt="" loading="lazy"><h3>Один</h3><p>Присоединяйтесь к тем, кому не хватает игрока.</p><b>Найти игру</b></a>
+<a class="ph" href="#igra" data-lv="0"><img src="img/t-try.webp" alt="" loading="lazy"><h3>Впервые</h3><p>Сыграйте с теми, кто тоже начинает.</p><b>Найти игру новичков</b></a>
+<a class="ph" href="#sobytiya"><img src="img/k-kollegi.webp" alt="" loading="lazy"><h3>С коллегами</h3><p>Общая игра или свой турнир.</p><b>Посмотреть варианты</b></a>
+<a class="ph" href="#trener"><img src="img/d-crate.webp" alt="" loading="lazy"><h3>С тренером</h3><p>Для первых шагов и уверенной игры.</p><b>Выбрать занятие</b></a>
+<a class="ph" href="#turniry"><img class="kt" src="img/k-kubok.webp" alt="" loading="lazy"><h3>На турнир</h3><p>Соревнования игроков республики.</p><b>Посмотреть турниры</b></a>
+</div>
+</div></section>
+
+<section class="pale" id="bron"><i id="ceny"></i><div class="in">
+<div class="hd"><h2>Цены</h2><p>За час и за весь корт.</p></div>
+<div class="prc" id="prc"></div>
+<div class="pgo"><a class="btn bl" data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener">Выбрать свободное время</a><p>Откроется страница брони клуба.</p></div>
+</div></section>
+
+<section class="night" id="igra"><div class="in">
+<div class="hd"><h2>Календарь клуба</h2><p>Нажмите на день и увидите его игры, занятия и турниры.</p></div>
+<div class="mh"><div class="mn"><button type="button" class="ar1" id="mp" aria-label="Предыдущий месяц"><svg viewBox="0 0 20 20"><path d="M12 5l-5 5 5 5"/></svg></button><h3 class="h" id="mt" aria-live="polite"></h3><button type="button" class="ar1" id="mx" aria-label="Следующий месяц"><svg viewBox="0 0 20 20"><path d="M8 5l5 5-5 5"/></svg></button><button type="button" class="td" id="td">Сегодня</button></div>
+<div class="fi" id="fi" role="group" aria-label="Что показать"></div></div>
+<div class="kal"><div class="day" id="day" aria-live="polite"></div>
+<div class="gr"><div class="wd" aria-hidden="true"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div><div class="dg" id="dg" role="group" aria-label="Дни"></div></div></div>
+<p class="exn"><span class="eg">События для примера</span></p>
+</div></section>
+<section id="soob">
+<div class="club">
+<div class="clt"><img src="img/n-team.webp" alt="Четыре ракетки у сетки" loading="lazy"><div><h2>Играем вместе</h2><p>Новые знакомства на корте и встречи, которые продолжаются за чаем.</p></div></div>
+<div class="own pf"><h3>Сообщество игроков</h3><p>Здесь договариваются об играх, находят партнёров своего уровня и первыми узнают о турнирах.</p><div class="soc" id="soc"></div><p class="soon" id="soon" role="status"></p></div>
+</div>
+</section>
+
+<section class="pf" id="pravila"><div class="in"><div class="rules">
+<div><h2>Правила за минуту</h2><div class="tabs" role="tablist" aria-label="Правила">
+<button role="tab" aria-selected="true" aria-controls="court"><b>Подача</b><span>Мяч ударяют об пол и подают снизу, не выше пояса. Он должен попасть в квадрат по диагонали, на стороне соперника.</span></button>
+<button role="tab" aria-selected="false" aria-controls="court"><b>Стекло</b><span>После отскока от пола мяч может удариться о стекло, и розыгрыш продолжается. Дайте ему отлететь от стены и бейте, пока он не коснулся пола второй раз.</span></button>
+<button role="tab" aria-selected="false" aria-controls="court"><b>Двое на двое</b><span>Партнёры двигаются вместе: либо оба у сетки, либо оба сзади. Если один ушёл вперёд, а второй остался, между ними остаётся пустое место.</span></button>
+<button role="tab" aria-selected="false" aria-controls="court"><b>Счёт</b><span>Как в большом теннисе: 15, 30, 40 и гейм. Кто первым взял шесть геймов с разницей в два, выиграл сет.</span></button>
+</div></div>
+<div class="court" id="court"><svg viewBox=".42 .21 23.16 11.58" role="img" aria-label="Схема корта сверху">
+<g class="v"><rect x="12" y="1" width="6.95" height="5" fill="#d6f23a" opacity=".28"/><path class="w d" d="M4.3 8.6Q11 7.6 16.6 3.3"/><circle class="p" cx="3.9" cy="8.7" r=".42"/><circle class="b" cx="16.6" cy="3.3" r=".3"/></g>
+<g><path class="w d" d="M7.5 3.6Q14 3.6 19.6 7"/><path class="w d" d="M19.6 7L21.9 8.3L18.9 9.5"/><path class="w" d="M22 6.9V9.7"/><circle class="p" cx="7.1" cy="3.6" r=".42"/><circle class="p" cx="18.4" cy="9.8" r=".42"/><circle class="b" cx="19.6" cy="7" r=".3"/></g>
+<g><path class="w" d="M9.8 3.5V8.5M19.8 3.5V8.5"/><path class="w d" d="M9 3.5H4.6M9 8.5H4.6"/><circle class="p" cx="9.8" cy="3.5" r=".5"/><circle class="p" cx="9.8" cy="8.5" r=".5"/><circle class="q" cx="19.8" cy="3.5" r=".5"/><circle class="q" cx="19.8" cy="8.5" r=".5"/></g>
+<g><text x="8.5" y="4.7">15</text><text x="15.5" y="4.7">30</text><text x="8.5" y="9.7">40</text><text x="15.5" y="9.7">Гейм</text></g>
+</svg></div></div>
+</div></div></section>
+
+<section class="white" id="sobytiya"><div class="in">
+<div class="eh"><h2>Своей компанией</h2><span class="eg">Список для примера</span></div>
+<div class="ev" id="ev"></div>
+</div></section>
+
+<section class="night" id="trener"><div class="in">
+<div class="hd"><h2>С тренером</h2><p>Занятие подберут под то, как вы играете сейчас. Длится час.</p></div>
+<div class="fmt">
+<a class="ph" href="#coaches"><img src="img/t-one.webp" alt="" loading="lazy"><h3>Один на один</h3><span class="tp" data-tp="0"></span><p>Покажут, как держать ракетку, и разберут ошибки.</p><b>Выбрать тренера</b></a>
+<a class="ph" data-ask href="https://wa.me/79880000000" target="_blank" rel="noopener"><img src="img/t-two.webp" alt="" loading="lazy"><h3>Вдвоём</h3><span class="tp" data-tp="1"></span><p>Общее занятие с близким человеком.</p><b>Записаться вдвоём</b></a>
+<a class="ph" data-ask href="https://wa.me/79880000000" target="_blank" rel="noopener"><img src="img/t-four.webp" alt="" loading="lazy"><h3>Вчетвером</h3><span class="tp" data-tp="2"></span><p>Сразу учитесь играть двое на двое.</p><b>Записаться вчетвером</b></a>
+</div>
+<div class="top"><div class="tt"><h3 class="h">Тренеры</h3><span class="eg">Карточки и цены занятий для примера</span></div><div class="ar"><button type="button" data-r="coaches" data-d="-1" aria-label="Назад"><svg viewBox="0 0 20 20"><path d="M12 5l-5 5 5 5"/></svg></button><button type="button" data-r="coaches" data-d="1" aria-label="Вперёд"><svg viewBox="0 0 20 20"><path d="M8 5l5 5-5 5"/></svg></button></div></div>
+<div class="rail" id="coaches" tabindex="0" role="region" aria-label="Тренеры"></div>
+</div></section>
+
+<section class="cupz" id="turniry">
+<div class="nx pf"><div><h2>Турниры</h2><p>Главные соревнования республики по паделу.</p></div><div id="next"></div></div>
+<div class="rs"><h3>Итоги прошлых турниров</h3><div id="results"></div></div>
+</section>
+
+<section class="night" id="gde"><div class="in mapz">
+<div><h2>Где играть</h2><p>Нажмите на место, и оно подсветится на карте.</p><div class="pls" id="places"></div><a class="btn" href="https://yandex.ru/maps/?text=%D0%9C%D0%B0%D1%85%D0%B0%D1%87%D0%BA%D0%B0%D0%BB%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A5%D0%B0%D0%B4%D0%B6%D0%B8%20%D0%91%D1%83%D0%BB%D0%B0%D1%87%D0%B0%2C%202%D0%B0" target="_blank" rel="noopener">Открыть клуб в Яндекс Картах</a></div>
+<div class="map" id="map"><img src="img/dagestan.webp" alt="Объёмная карта Дагестана с кортами" loading="lazy"><i class="pin" data-p="mah" style="left:69.05%;top:53.24%;font-style:normal"><span>Махачкала</span></i><i class="pin" data-p="kub" style="left:71.88%;top:74.22%;font-style:normal"><span>Кубачи</span></i><i class="pin z" data-p="gor" style="left:45.78%;top:71.31%;font-style:normal"><span>Горные районы</span></i><span class="sea" style="left:66%;top:24%">Каспийское море</span></div>
+</div></section>
+
+<section class="white" id="voprosy"><div class="in lr">
+<div><h2>Вопросы</h2><p>Что полезно знать перед игрой.</p><a class="btn" data-ask href="https://wa.me/79880000000" target="_blank" rel="noopener">Задать вопрос администратору</a></div>
+<div><details open><summary>Можно прийти, если я ни разу не играл?</summary><p>Да. Правила простые, а в «Найти игру» есть отдельные игры для новичков.</p></details><details><summary>Можно ли прийти втроём?</summary><p>Да. Напишите администратору, на какое время взяли корт, и он поможет найти четвёртого игрока.</p></details><details><summary>Нужно ли ходить на тренировки?</summary><p>Нет. Можно бронировать корт и просто играть, занятия с тренером по желанию.</p></details><details><summary>Чем падел отличается от тенниса?</summary><p>Корт меньше и окружён стеклом, от которого можно играть. Подают снизу, а у ракетки нет струн. Поэтому научиться играть проще.</p></details><details><summary>Можно ли с детьми?</summary><p>С какого возраста можно на корт, уточните у администратора. Детскую академию клуб пока планирует.</p></details></div>
+</div></section>
+
+<section class="pale" id="pressa"><div class="in"><h2>Пресса</h2><div class="press" id="press"></div></div></section>
+</main>
+
+<section class="last"><div class="in"><h2>До встречи на корте</h2><div class="btns"><a class="btn" data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener">Забронировать корт</a><a class="btn ol" href="#igra">Найти игру</a></div></div></section>
+<div id="docs" hidden><div class="in dw">
+<nav class="dn" aria-label="Документы"><a class="bk" href="#hero">На главную</a><a href="#doc-vse">Все документы</a><a href="#doc-politika">Политика обработки персональных данных</a><a href="#doc-soglasie">Согласие на обработку персональных данных</a><a href="#doc-cookie">Согласие на cookie</a><a href="#doc-klub">Правила клуба</a><a href="#doc-oferta">Публичная оферта</a></nav>
+<div class="dt">
+<p class="pj"><b>Это проект документа.</b> До запуска сайта его проверит юрист клуба. Жёлтым отмечено то, что заполнит клуб.</p>
+
+<article id="doc-vse"><h1>Документы</h1>
+<ul class="dl"><li><a href="#doc-politika"><b>Политика обработки персональных данных</b><span>Какие данные получает клуб, зачем они нужны и как попросить их удалить.</span></a></li><li><a href="#doc-soglasie"><b>Согласие на обработку персональных данных</b><span>Отдельный документ для случаев, когда нужно ваше разрешение.</span></a></li><li><a href="#doc-cookie"><b>Согласие на cookie</b><span>Что разрешает кнопка «Принять» и как передумать.</span></a></li><li><a href="#doc-klub"><b>Правила клуба</b><span>Как вести себя на корте, что с опозданиями и детьми.</span></a></li><li><a href="#doc-oferta"><b>Публичная оферта</b><span>Условия брони, оплаты и возврата денег.</span></a></li></ul>
+<h2>Реквизиты</h2>
+<dl class="rq"><dt>Название</dt><dd data-c="name"></dd><dt>ИНН</dt><dd data-c="inn"></dd><dt>ОГРН или ОГРНИП</dt><dd data-c="ogrn"></dd><dt>Юридический адрес</dt><dd data-c="legal"></dd><dt>Адрес клуба</dt><dd data-c="address"></dd><dt>Часы работы</dt><dd data-c="hours"></dd><dt>Телефон</dt><dd data-c="phone"></dd><dt>Почта</dt><dd data-c="email"></dd></dl></article>
+
+<article id="doc-politika"><h1>Политика обработки персональных данных</h1>
+<p class="dd">Действует с <i data-c="date"></i></p>
+<h2>1. Кто отвечает за данные</h2>
+<p>Оператор персональных данных: <i data-c="name"></i>, ИНН <i data-c="inn"></i>, адрес <i data-c="legal"></i>. В этом документе мы называем его «клуб».</p>
+<p>По любым вопросам о данных пишите на <i data-c="email"></i>. За работу с персональными данными отвечает <i data-c="dpo"></i>.</p>
+<p>Политика составлена по Федеральному закону от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+<h2>2. Что происходит на сайте</h2>
+<p>На сайте нет регистрации, форм с вашими данными и онлайн-оплаты. Кнопка «Забронировать корт» открывает отдельную страницу брони клуба, app.pound4padel.pro. <mark>Какие данные собирает она, клуб опишет отдельно</mark> Когда вы записываетесь в игру или на занятие, сайт готовит текст с днём и временем и открывает переписку с администратором. Что написать и отправлять ли сообщение, решаете вы. Сам сайт этот текст не сохраняет.</p>
+<p>Сайт может считать посещения через сервис «Яндекс Метрика», но только если вы нажали «Принять» в окне о cookie. До этого и после отказа счётчик не загружается. Рекламных меток на сайте нет. <mark>Сейчас счётчик не подключён. Клуб решит, нужен ли он</mark></p>
+<p>Ваш выбор запоминает только ваш браузер, на 12 месяцев. Что именно вы разрешаете, написано в <a href="#doc-cookie">согласии на cookie</a>.</p>
+<h2>3. Какие данные и зачем</h2>
+<div class="tw"><table><thead><tr><th>Цель</th><th>Данные</th><th>Основание</th><th>Срок хранения</th></tr></thead><tbody>
+<tr><td>Ответить на ваш вопрос</td><td>Имя, контакт, с которого вы написали, текст переписки</td><td>Ваше согласие</td><td><i data-c="keepask"></i></td></tr>
+<tr><td>Забронировать корт, записать в игру или на занятие</td><td>Имя, телефон или другой контакт, день, время, корт, как вы играете</td><td>Договор с вами или его подготовка по вашей просьбе</td><td><i data-c="keepbook"></i></td></tr>
+<tr><td>Принять оплату и вернуть деньги</td><td>Имя, контакт, сумма, данные для возврата</td><td>Договор, законы о бухгалтерском и налоговом учёте</td><td>5 лет после года, в котором была оплата</td></tr>
+<tr><td>Посчитать посещения сайта</td><td>Cookie, IP-адрес, вид устройства и браузера, открытые страницы</td><td>Ваше согласие в окне о cookie</td><td>12 месяцев или до отзыва</td></tr>
+<tr><td>Рассказать о турнирах и новостях</td><td>Имя и контакт</td><td>Отдельное согласие</td><td>Пока вы его не отзовёте</td></tr>
+</tbody></table></div>
+<p>Данные о здоровье, национальности и религии клуб не спрашивает. Биометрию не собирает. Пожалуйста, не присылайте в переписке паспорт и номера карт.</p>
+<h2>4. Что клуб делает с данными</h2>
+<p>Собирает, записывает, хранит, уточняет, использует, передаёт в случаях из раздела 5, обезличивает и удаляет. Делать это можно на компьютере и на бумаге. Решений, которые принимает только программа, клуб не использует.</p>
+<h2>5. Кому данные могут передать</h2>
+<p>Клуб не продаёт данные. Их могут получить:</p>
+<ul><li>тренер или организатор игры, на которую вы записались, в нужном для этого объёме;</li><li>банк или платёжный сервис: <i data-c="bank"></i>;</li><li>ООО «ЯНДЕКС», если вы разрешили считать посещения;</li><li>сервис бронирования: <i data-c="booking"></i>;</li><li>государственные органы, когда этого требует закон.</li></ul>
+<h2>6. Где данные хранятся</h2>
+<p>Базы с данными граждан России находятся в России: <i data-c="storage"></i>. Этого требует часть 5 статьи 18 закона № 152-ФЗ.</p>
+<p><mark>Клуб укажет, через какой сервис принимает заявки. Для заявок с персональными данными нужен сервис, который хранит их в России</mark></p>
+<p>После запуска сайта клуб не передаёт данные за границу. Если это понадобится, он заранее уведомит Роскомнадзор и изменит эту политику.</p>
+<h2>7. Как данные защищены</h2>
+<p>Доступ к ним есть только у сотрудников, которым он нужен для работы. Клуб назначает ответственного, ставит пароли и следит, кто открывает данные. Если случится утечка, клуб сообщит о ней в Роскомнадзор за 24 часа, а результаты проверки отправит за 72 часа.</p>
+<h2>8. Ваши права</h2>
+<p>Вы можете узнать, какие ваши данные есть у клуба, попросить их исправить или удалить, отозвать согласие и отказаться от рассылки. Для этого напишите на <i data-c="email"></i> или по адресу <i data-c="legal"></i>. Укажите имя и контакт, с которого вы обращались.</p>
+<p>Клуб ответит за 10 рабочих дней. Если нужно больше времени, он объяснит причину и может продлить срок не больше чем на 5 рабочих дней. После отзыва согласия данные удалят за 30 дней, кроме тех, что клуб обязан хранить по закону.</p>
+<p>Если вы не согласны с ответом, можно пожаловаться в Роскомнадзор или обратиться в суд.</p>
+<h2>9. Данные детей</h2>
+<p>За ребёнка до 14 лет пишет и даёт согласие родитель или другой законный представитель. Подросток от 14 до 18 лет записывается с согласия родителя.</p>
+<h2>10. Когда данные удаляют</h2>
+<p>Когда цель достигнута, прошёл срок хранения или вы отозвали согласие, а других законных причин хранить данные нет.</p>
+<h2>11. Если политика изменится</h2>
+<p>Новая версия появится на этой странице с новой датой.</p></article>
+
+<article id="doc-soglasie"><h1>Согласие на обработку персональных данных</h1>
+<p>Это отдельный документ. Его не объединяют с офертой и правилами клуба: так с 1 сентября 2025 года требует статья 9 закона № 152-ФЗ. Просто открыв сайт или скопировав заявку, вы согласие не даёте.</p>
+<h2>Когда оно нужно</h2>
+<p>Чтобы забронировать корт, отдельное согласие не требуется: данные нужны для самой брони. Согласие клуб попросит, если хочет писать вам о турнирах или хранить переписку после ответа.</p>
+<h2>Текст согласия</h2>
+<div class="fm">
+<p>Я, <u>фамилия, имя, отчество</u>, контакт <u>телефон или почта</u>, свободно, по своей воле и в своём интересе разрешаю <i data-c="name"></i> (ИНН <i data-c="inn"></i>, адрес <i data-c="legal"></i>) обрабатывать мои персональные данные.</p>
+<p><b>Для чего.</b> Каждую цель я отмечаю отдельно:</p>
+<ul class="ck"><li>ответить на мой вопрос и сохранить переписку, чтобы вернуться к ней позже;</li><li>присылать мне сообщения о турнирах, играх и новостях клуба.</li></ul>
+<p><b>Какие данные:</b> имя, телефон, почта или другой контакт, который я указал, и текст моих сообщений.</p>
+<p><b>Что с ними можно делать:</b> собирать, записывать, хранить, уточнять, использовать и удалять, на компьютере и на бумаге.</p>
+<p><b>Кто обрабатывает по поручению клуба:</b> <i data-c="processor"></i>.</p>
+<p><b>Срок:</b> <i data-c="consent"></i> или пока я не отзову согласие.</p>
+<p><b>Как отозвать:</b> написать на <i data-c="email"></i> или по адресу <i data-c="legal"></i>. Отказ от сообщений о турнирах не мешает бронировать корт.</p>
+<p>Дата <u>число, месяц, год</u>, подпись или отметка на сайте <u>подпись</u></p>
+</div>
+<h2>Если согласие дают на сайте</h2>
+<p>Отметки должны быть пустыми, пока вы сами их не поставите. Клуб хранит запись о том, когда и на какой текст вы согласились.</p></article>
+
+<article id="doc-cookie"><h1>Согласие на cookie</h1>
+<p>Cookie это небольшие файлы, которые сайт сохраняет в вашем браузере. Сайт открывается и работает одинаково при любом вашем ответе.</p>
+<h2>Что вы разрешаете кнопкой «Принять»</h2>
+<div class="fm">
+<p>Я разрешаю <i data-c="name"></i> (ИНН <i data-c="inn"></i>, адрес <i data-c="legal"></i>) обрабатывать данные о моём посещении сайта.</p>
+<p><b>Для чего:</b> посчитать посещения и понять, какие разделы открывают.</p>
+<p><b>Какие данные:</b> cookie, IP-адрес, вид устройства и браузера, открытые страницы, время посещения.</p>
+<p><b>Что с ними можно делать:</b> собирать, записывать, хранить, использовать и удалять с помощью программ.</p>
+<p><b>Кто обрабатывает по поручению клуба:</b> ООО «ЯНДЕКС», сервис «Яндекс Метрика».</p>
+<p><b>Срок:</b> 12 месяцев или пока я не передумаю.</p>
+</div>
+<h2>Что будет после отказа</h2>
+<p>Счётчик не загрузится, и данных о вашем посещении он не получит. В браузере останется только запись о самом отказе, чтобы не спрашивать вас каждый раз.</p>
+<h2>Как передумать</h2>
+<p>Нажмите «Настройки cookie» внизу любой страницы и выберите другой ответ. После отказа сайт удалит cookie счётчика из вашего браузера.</p>
+<h2>Это согласие не про бронь</h2>
+<p>Кнопка «Принять» не разрешает клубу писать вам и не относится к вашим заявкам. Для сообщений о турнирах есть <a href="#doc-soglasie">отдельное согласие</a>.</p>
+<p><mark>До подключения счётчика клуб настроит на своём сервере запись о том, когда и на какой текст человек согласился</mark></p></article>
+
+<article id="doc-klub"><h1>Правила клуба</h1>
+<p>Они нужны, чтобы всем было удобно и безопасно. Как играть и считать очки, написано в разделе <a href="#pravila">«Правила за минуту»</a>.</p>
+<h2>Перед игрой</h2>
+<ul><li>Клуб работает: <i data-c="hours"></i>.</li><li>Приходите заранее, чтобы переодеться: <i data-c="early"></i>.</li><li>Если вы опоздали, игра заканчивается в то время, на которое взят корт. Исключения: <i data-c="late"></i>.</li><li>Как отменить или перенести бронь, написано в <a href="#doc-oferta">оферте</a>.</li></ul>
+<h2>Обувь и ракетки</h2>
+<ul><li>Выходите на корт в чистой спортивной обуви. Обувь: <i data-c="shoes"></i>.</li><li>Ракетки и мячи: <i data-c="rent"></i>.</li><li>Если вещи клуба сломались или потерялись по вашей вине, нужно возместить реальный ущерб.</li></ul>
+<h2>На корте</h2>
+<ul><li>Перед первой игрой послушайте администратора или тренера, он расскажет о безопасности.</li><li>Надевайте на руку шнурок ракетки: так она не вылетит.</li><li>Не опирайтесь на сетку и не залезайте на стекло и ограждение.</li><li>Не выходите на корт, пока на нём играют другие.</li><li>Увидели трещину в стекле или мокрый пол, остановите игру и скажите администратору.</li></ul>
+<h2>Здоровье</h2>
+<ul><li>Если вы плохо себя чувствуете или врач запретил вам нагрузки, игру лучше отложить.</li><li>Стало плохо или получили травму, сразу зовите администратора. Аптечка и вызов скорой бесплатны.</li></ul>
+<h2>Дети</h2>
+<ul><li>С какого возраста можно играть: <i data-c="age"></i>.</li><li>Дети до 14 лет находятся в клубе со взрослым, который за них отвечает.</li></ul>
+<h2>Женский день</h2>
+<p>Когда: <i data-c="women"></i>.</p>
+<h2>Фото и видео</h2>
+<p>Снимать своих друзей можно. Других людей снимайте только с их разрешения. Съёмка в женский день: <i data-c="photo"></i>.</p>
+<h2>Чего нельзя</h2>
+<ul><li>Курить, в том числе вейп. На спортивных объектах это запрещает закон № 15-ФЗ.</li><li>Приносить и пить алкоголь, приходить в состоянии опьянения.</li><li>Оскорблять других гостей и сотрудников.</li></ul>
+<p>Если гость нарушает правила и мешает другим, администратор может попросить его закончить игру.</p>
+<h2>Если что-то не понравилось</h2>
+<p>Скажите администратору или напишите на <i data-c="email"></i>. Телефон клуба: <i data-c="phone"></i>.</p></article>
+
+<article id="doc-oferta"><h1>Публичная оферта</h1>
+<p class="dd">Действует с <i data-c="date"></i>. Пока документ не заполнен и не утверждён клубом, он не является офертой.</p>
+<h2>1. Кто и о чём договаривается</h2>
+<p>Исполнитель: <i data-c="name"></i>, ИНН <i data-c="inn"></i>, ОГРН или ОГРНИП <i data-c="ogrn"></i>. Гость: любой человек, который бронирует корт или занятие для себя и своих близких.</p>
+<p>Клуб предоставляет корт на выбранное время, место в открытой игре или занятие с тренером, а гость это оплачивает.</p>
+<h2>2. Как заключается договор</h2>
+<ol><li>Вы выбираете день, время и корт на странице брони клуба, app.pound4padel.pro. <mark>Клуб проверит, как бронь подтверждается там, и уточнит следующие пункты</mark></li><li>Администратор присылает подтверждение с номером брони, адресом, временем и ценой.</li><li>Договор заключён, когда вы оплатили бронь или подтвердили её так: <i data-c="accept"></i>.</li></ol>
+<h2>3. Цена и оплата</h2>
+<p>Цены опубликованы в разделе <a href="#ceny">«Цены»</a>. <mark>Сейчас там примеры, настоящие цены поставит клуб</mark> Цена подтверждённой брони не меняется.</p>
+<p>Как можно заплатить: <i data-c="pay"></i>. Предоплата: <i data-c="prepay"></i>. Клуб выдаёт чек. Кому положены скидки: <i data-c="discount"></i>.</p>
+<h2>4. Если вы передумали</h2>
+<p>От брони можно отказаться в любое время. Клуб вернёт деньги, но может удержать расходы, которые он уже понёс из-за этой брони и может подтвердить. Это право даёт статья 32 Закона «О защите прав потребителей».</p>
+<p>Просим предупредить об отмене заранее: <i data-c="cancel"></i>. Как перенести игру: <i data-c="move"></i>.</p>
+<p>Чтобы вернуть деньги, напишите на <i data-c="email"></i> или администратору и укажите номер брони. Срок возврата: <i data-c="refund"></i>. Деньги вернутся тем же способом, каким вы платили.</p>
+<h2>5. Если игру отменил клуб</h2>
+<p>Клуб предложит другое время или вернёт всю сумму, как выберете вы. Если для открытой игры не набралось людей, действует то же правило.</p>
+<h2>6. Обязанности</h2>
+<p>Клуб отвечает за исправный корт, рассказывает о безопасности, бесплатно вызывает скорую и даёт аптечку. Гость соблюдает <a href="#doc-klub">правила клуба</a> и бережёт имущество.</p>
+<h2>7. Ответственность</h2>
+<p>Клуб отвечает за вред здоровью и имуществу из-за некачественной услуги так, как требует закон. Гость возмещает реальный ущерб, если повредил имущество клуба по своей вине. Ничто в этом документе не ограничивает ваши права потребителя.</p>
+<h2>8. Если возник спор</h2>
+<p>Напишите претензию на <i data-c="email"></i> или по адресу <i data-c="legal"></i>. Клуб ответит в срок, который установлен законом для вашего требования. Вы также можете обратиться в Роспотребнадзор или в суд, в том числе по месту своего жительства.</p>
+<h2>9. На чём основан документ</h2>
+<ul><li>Гражданский кодекс РФ, статьи 435–438 и глава 39;</li><li>Закон РФ от 07.02.1992 № 2300-1 «О защите прав потребителей»;</li><li>Правила оказания физкультурно-оздоровительных услуг, постановление Правительства РФ от 30.01.2023 № 129.</li></ul>
+<h2>10. Реквизиты</h2>
+<p><i data-c="name"></i>, ИНН <i data-c="inn"></i>, ОГРН или ОГРНИП <i data-c="ogrn"></i>. Адрес: <i data-c="legal"></i>. Телефон: <i data-c="phone"></i>. Почта: <i data-c="email"></i>.</p></article>
+</div></div></div>
+<footer><div class="in fg">
+<div><img src="img/logo.webp" alt="Федерация падела Дагестана" loading="lazy"><p>Махачкала, ул. Хаджи Булача, 2а<br><a href="tel:+79880000000">+7 988 000-00-00</a></p></div>
+<div class="fn"><h3>Игра</h3><a data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener">Забронировать корт</a><a href="#igra">Найти игру</a><a href="#pravila">Правила</a><a href="#sobytiya">Своей компанией</a></div>
+<div class="fn"><h3>Клуб</h3><a href="#klub">О клубе</a><a href="#trener">С тренером</a><a href="#turniry">Турниры</a><a href="#gde">Где играть</a><a href="#pressa">Пресса</a></div>
+<div class="fn"><h3>Контакты</h3><a href="#voprosy">Ответы на вопросы</a><a data-ask href="https://wa.me/79880000000" target="_blank" rel="noopener">Написать администратору</a><a target="_blank" rel="noopener" href="https://www.instagram.com/padeldagestan/">Instagram</a><a data-ask href="https://wa.me/79880000000" target="_blank" rel="noopener">Построить корт</a><a data-ask href="https://wa.me/79880000000" target="_blank" rel="noopener">Стать партнёром</a></div>
+<div class="lg"><a href="#doc-politika">Политика обработки персональных данных</a><a href="#doc-soglasie">Согласие на обработку персональных данных</a><a href="#doc-klub">Правила клуба</a><a href="#doc-oferta">Публичная оферта</a><a href="#doc-vse">Все документы</a><a href="#panel">Вход для администратора</a><button type="button" id="ckset">Настройки cookie</button></div>
+<small>Это демо-сайт. Почти все картинки нарисованы, их заменят настоящие фото.</small>
+</div></footer>
+<div id="panel" hidden><div class="a-in">
+<div class="a-top"><p class="h" role="heading" aria-level="1" id="a-ttl" tabindex="-1">Панель администратора</p><div class="a-tabs" id="a-tabs"><button type="button" class="a-b" data-t="day" aria-pressed="true">Расписание</button><button type="button" class="a-b" data-t="price" aria-pressed="false">Цены</button></div><a href="#hero">Вернуться на сайт</a></div>
+<p class="a-note">Пробная версия. Записи хранятся только в этом браузере, на других устройствах их не видно.</p>
+<div id="a-day"><div class="dts" id="a-dts" role="group" aria-label="День"></div>
+<div class="a-day"><p class="h" role="heading" aria-level="2" id="a-dn" aria-live="polite"></p><label>Другая дата <input type="date" id="a-date"></label></div>
+<div class="a-st" id="a-st"></div>
+<div class="a-two"><div><div class="a-g" id="a-g"></div>
+<div class="a-lg"><span><i style="background:#0b3ad6"></i>Бронь</span><span><i style="background:#d6f23a"></i>Ждёт ответа</span><span><i style="background:#0a1030"></i>Игра, занятие, турнир</span><span><i style="background:var(--l2)"></i>Корт закрыт</span></div></div>
+<div class="a-r"><h3 id="a-qt">Новые заявки</h3><div class="a-r" id="a-q" aria-live="polite"></div></div></div></div>
+<div id="a-price" hidden><div class="a-ps" id="a-ps"></div><p class="a-note">Новая цена сразу появляется в разделе «Цены».</p></div>
+<p class="a-note"><button type="button" class="a-b r" id="a-reset">Стереть пробные записи</button></p>
+<dialog id="a-f" aria-labelledby="a-ft"><form novalidate>
+<div class="a-h"><h3 id="a-ft"></h3><button type="button" class="a-b" data-x>Отмена</button></div>
+<div class="a-k" id="a-k" role="group" aria-label="Что записать"></div>
+<label class="half">Дата<input type="date" name="date"></label><label class="half">Корт<select name="court"></select></label>
+<label class="half">Начало<select name="from"></select></label><label class="half">Сколько<select name="len"></select></label>
+<label data-for="book">Имя<input name="name" autocomplete="off"></label><label data-for="book">Телефон<input name="phone" type="tel" autocomplete="off"></label>
+<label data-for="занятие турнир">Название<input name="title" autocomplete="off"></label>
+<label class="half" data-for="игра занятие турнир">Для кого<select name="level"></select></label><label class="half" data-for="игра занятие турнир">Свободных мест<input name="seats" type="number" min="0" inputmode="numeric"></label>
+<label data-for="занятие турнир">Цена с человека, ₽<input name="price" type="number" min="0" inputmode="numeric"></label>
+<label data-for="close">Причина<input name="note" autocomplete="off" placeholder="Например, ремонт"></label>
+<label class="ch" data-for="book"><input type="checkbox" name="paid">Оплачено</label>
+<label class="ch" id="a-wk" data-for="игра занятие турнир close"><input type="checkbox" name="weekly">Повторять каждую неделю</label>
+<p class="a-sum" data-for="book" id="a-sum"></p><p class="a-er" id="a-er" role="alert"></p>
+<div class="a-x"><button class="a-b p">Сохранить</button><span class="a-x" id="a-del"></span></div>
+</form></dialog>
+</div></div>
+<section class="ck-w" id="ckw" aria-labelledby="ckh" hidden><h2 id="ckh">Cookie и ваши данные</h2>
+<p>Клуб хочет считать посещения сайта. Для этого нужны cookie и данные о вашем устройстве. Разрешаете их обрабатывать? <a href="#doc-cookie">Подробнее</a></p>
+<div><button type="button" class="btn" data-ck="yes">Принять</button><button type="button" class="btn" data-ck="no">Отклонить</button></div></section>
+<a class="btn fl" id="fl" data-book href="https://app.pound4padel.pro/" target="_blank" rel="noopener">Забронировать корт</a>
+<script>
+const BRON='https://app.pound4padel.pro/';
+const ASK='https://wa.me/79880000000',ASKNAME='WhatsApp';
+const CLUB={
+ name:['','полное название или ФИО предпринимателя'],inn:['','ИНН'],ogrn:['','номер'],
+ legal:['','юридический адрес'],address:['г. Махачкала, ул. Хаджи Булача, 2а','адрес клуба'],hours:['каждый день с 07:00 до 01:00','часы работы'],phone:['+7 988 000-00-00','телефон'],email:['','почта для обращений'],
+ date:['','дата'],dpo:['','имя или должность ответственного'],keepask:['','сколько хранится переписка'],keepbook:['','сколько хранятся брони'],
+ bank:['','название'],booking:['страница брони клуба, app.pound4padel.pro','название или «не используется»'],storage:['','хостинг или сервис в России'],processor:['','название и адрес сервиса или «никто»'],consent:['','срок согласия'],
+ early:['10–15 минут','за сколько минут'],late:['','если есть'],shoes:['сменная спортивная','какая нужна'],rent:['ракетки и мячи входят в цену корта','есть ли прокат и сколько стоит'],age:['','возраст'],women:['каждая пятница, все корты только для девушек','дни, часы и условия'],photo:['','разрешена или нет'],
+ accept:['','ответом в переписке, предоплатой или иначе'],pay:['на ресепшене или по QR-коду','карта, перевод, наличные'],prepay:['полная, на всю стоимость брони','нужна ли и какая'],discount:['','кому и сколько'],cancel:['','за сколько часов'],move:['','условия переноса'],refund:['','сколько дней']
+};
+const METRIKA='';
+const FOUNDER={name:'Ислам Махачев',role:'Президент Федерации падела Дагестана',quote:'',photo:'img/osnovatel.webp',sample:true};
+const NEXT=null;
+const LINKS=[
+ {name:'Чат игроков',url:''},
+ {name:'Telegram-канал',url:''},
+ {name:'Instagram',url:'https://www.instagram.com/padeldagestan/'},
+ {name:'ВКонтакте',url:''}
+];
+const RESULTS=[
+ {name:'Первый чемпионат Дагестана',info:'Махачкала, 2026 год. Призовой фонд 600\u00a0000\u00a0₽',
+  places:['Мансур Мухтасаров и Ислам Мамедов','Магомед Нурбагомедов и Абакар Джалилов','Асем Медетов и Рамазанкади Юсупов'],
+  src:'РГВК «Дагестан»',url:'https://rgvktv.ru/news/pervyi-cempionat-dagestana-po-padelu-prosel-v-maxackale/'}
+];
+const PRESS=[
+ {title:'Первый чемпионат Дагестана по паделу прошёл в Махачкале',from:'РГВК «Дагестан», 8 декабря 2026',url:'https://rgvktv.ru/news/pervyi-cempionat-dagestana-po-padelu-prosel-v-maxackale/'},
+ {title:'В Дагестане открылся первый падел-центр',from:'«Нур-Свет», 30 июня 2026',url:'https://nur-05.ru/news/v-dagestane-otkrylsya-pervyj-padel-czentr'},
+ {title:'Как дагестанец развивает в России падел',from:'«Новое дело», 1 декабря 2025',url:'https://ndelo.ru/novosti/kak-dagestanec-razvivaet-v-rossii-padel'}
+];
+const PLACES=[
+ {pin:'mah',name:'Махачкала',tag:'Клуб открыт',info:'Клуб Pound4Padel. Улица Хаджи Булача, 2а, вход с центрального крыльца.',photo:'img/d-net.webp'},
+ {pin:'kub',name:'Кубачи',tag:'Корт есть',info:'Корт при отеле.'},
+ {pin:'gor',name:'Горные районы',tag:'В планах',info:'Места и даты пока не объявлены.'}
+];
+const COACHES=[1,2,3,4].map(()=>({name:'Имя тренера',role:'Уровень и стаж',info:'Здесь будет рассказ о тренере: опыт и с кем он занимается.',photo:''}));
+const EVENTS=[
+  {name:'Семейный выходной',info:'Братья, сёстры, родители и общий корт на пару часов.',photo:'img/k-krossovki.webp',pos:'50% 40%'},
+ {name:'Турнир для своих',info:'Соберите друзей или коллег. Мы составим пары, посчитаем очки и наградим победителей.',photo:'img/e-medals.webp'},
+ {name:'Выход с классом',info:'Приводите класс. Детям покажут, как подавать, и дадут сыграть.',photo:'img/e-cones.webp'},
+ {name:'Корты только для\u00a0вас',info:'Все корты на ваше время, без посторонних.',photo:'img/k-dver.webp',pos:'62% 40%'}
+];
+const PRICES=[
+ {name:'Под крышей',size:'Три корта, один из них семейный',rows:[['07:00–11:00','4 000 ₽'],['11:00–17:00','3 000 ₽'],['17:00–23:00','4 000 ₽'],['23:00–01:00','3 000 ₽']],note:'Полтора часа: 6 500 ₽, когда час стоит 4 000 ₽, и 5 000 ₽ в остальное время.'},
+ {name:'На улице',size:'Один корт',rows:[['07:00–01:00','2 000 ₽']],note:'Полтора часа: 3 000 ₽.',plus:['По пятницам все корты только для девушек']}
+];
+const TRAIN=['3 000 ₽','1 800 ₽ с человека','1 000 ₽ с человека'];
+const LEVELS=['Новички','Играют иногда','Играют уверенно'];
+const WEEK={
+ 1:[],
+ 2:[['игра',19,21,0,2],['игра',21,23,1,1]],
+ 3:[['занятие',18,19,0,3,'Первое занятие',1000],['игра',20,22,2,1]],
+ 4:[['игра',19,21,0,1],['игра',21,23,1,2]],
+ 5:[['игра',17,19,0,2,'Женская игра'],['игра',19,21,1,1,'Женская игра'],['игра',21,23,2,2,'Женская игра']],
+ 6:[['занятие',10,11,0,2,'Первое занятие',1000],['игра',14,16,1,3],['игра',18,20,0,1]],
+ 0:[['игра',12,14,0,2],['турнир',16,19,null,6,'Турнир выходного дня',1500]]
+};
+const DATES={};
+const BUSY=(date,court,hour)=>(date.getDate()*7+hour*5+court*3)%11<2;
+const PANEL=false;
+const esc=x=>String(x??'').replace(/[&<>"']/g,q=>'&#'+q.charCodeAt()+';');
+const BOOK=(()=>{const K='padel-panel',subs=[],blank=()=>({items:[],joins:[],off:{},price:{}});
+const read=()=>{try{const v=JSON.parse(localStorage.getItem(K));if(v&&Array.isArray(v.items))return {...blank(),...v}}catch{}return blank()};
+let s=PANEL?read():blank(),memo={};
+const tell=()=>{memo={};subs.forEach(f=>f())},save=()=>{try{localStorage.setItem(K,JSON.stringify(s))}catch{}tell()};
+if(PANEL)addEventListener('storage',e=>{if(e.key===K||e.key===null){s=read();tell()}});
+const iso=x=>[x.getFullYear(),x.getMonth()+1,x.getDate()].map(q=>String(q).padStart(2,'0')).join('-'),day=t=>{const [y,m,d]=t.split('-').map(Number);return new Date(y,m-1,d)};
+const hit=(a,b)=>(a.court==='all'||b.court==='all'||a.court===b.court)&&a.from<Math.ceil(b.to)&&b.from<Math.ceil(a.to);
+const list=x=>{const d=iso(x);if(memo[d])return memo[d];const w=x.getDay(),own=DATES[d];
+const base=(own||WEEK[w]||[]).map(g=>({id:`w|${d}|${g[0]}|${g[1]}`,series:own?null:`w|${w}|${g[0]}|${g[1]}`,kind:g[0],date:d,from:g[1],to:g[2],level:g[3],seats:g[4],title:g[5],price:g[6],court:g[0]==='турнир'?'all':0,base:true}));
+if(NEXT&&NEXT.date===d)base.push({id:'next',kind:'турнир',date:d,from:NEXT.from||10,to:NEXT.to||20,level:null,seats:null,title:NEXT.name,price:null,court:'all',base:true});
+const mine=s.items.filter(q=>q.weekly?q.date<=d&&day(q.date).getDay()===w:q.date===d).map(q=>q.weekly?{...q,id:q.id+'|'+d,series:q.id,date:d}:q);
+const ex=[];for(const c of PRICES.keys())for(let h=8;h<24;h++){const q={id:`x|${d}|${c}|${h}`,kind:'book',date:d,court:c,from:h,to:h+1,name:'Пример брони',paid:true,base:true};if(BUSY(x,c,h)&&![...base,...mine].some(z=>hit(z,q)))ex.push(q)}
+return memo[d]=[...base,...mine,...ex].filter(q=>!s.off[q.id]&&!s.off[q.series]).map(q=>q.seats==null?q:{...q,seats:Math.max(0,q.seats-s.joins.filter(j=>j.ev===q.id&&j.ok).length)}).sort((a,b)=>a.from-b.from)};
+const price=(c,i)=>s.price[c+'-'+i]??+PRICES[c].rows[i][1].replace(/\D/g,''),
+cost=(c,a,z)=>{if(c==='all')return PRICES.reduce((q,_,i)=>q+cost(i,a,z),0);let q=0;for(let t=a;t<z;t+=.5)q+=price(c,PRICES[c].rows.findIndex(r=>{const [u,v]=r[0].split('–').map(parseFloat);return t>=u&&t<(v>u?v:v+24)}))/2;return q};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const clash=(q,skip)=>{for(let k=0;k<(q.weekly?12:1);k++){const x=day(q.date);x.setDate(x.getDate()+7*k);const z=list(x).find(z=>z.id!==skip&&!(q.weekly&&z.id.startsWith('x|'))&&hit(z,q));if(z)return z}return null};
+const drop=q=>{s.items=s.items.filter(z=>z.id!==q.id);if(q.base||q.series)s.off[q.id]=1};
+return {iso,day,list,price,cost,clash,hit,on:f=>subs.push(f),
+events:x=>list(x).filter(q=>q.kind!=='book'&&q.kind!=='close'),
+busy:(x,c,h)=>list(x).some(q=>hit(q,{court:c,from:h,to:h+1})),
+put:(q,was)=>{const id=was&&!was.base&&!was.series?was.id:uid();if(was){drop(was);s.joins.forEach(j=>{if(j.ev===was.id)j.ev=id})}s.items.push({...q,id});save()},
+del:(q,all)=>{s.joins=s.joins.filter(j=>j.ev!==q.id);if(all){s.items=s.items.filter(z=>z.id!==q.series);s.off[q.series]=1}else drop(q);save()},
+setPrice:(c,i,v)=>{s.price[c+'-'+i]=v;save()},
+ask:q=>{if(!PANEL||clash(q))return;s.items.push({...q,id:uid(),kind:'book',status:'new',at:Date.now()});save()},
+join:q=>{if(!PANEL||s.joins.some(j=>j.ev===q.id&&!j.ok))return;s.joins.push({id:uid(),ev:q.id,date:q.date,from:q.from,to:q.to,title:q.title||'Игра',at:Date.now()});save()},
+wait:()=>[...s.items.filter(q=>q.status==='new'),...s.joins.filter(j=>!j.ok)].sort((a,b)=>a.at-b.at),
+answer:(id,yes)=>{const q=s.items.find(z=>z.id===id),j=s.joins.find(z=>z.id===id);if(yes){if(q)delete q.status;if(j)j.ok=1}else{s.items=s.items.filter(z=>z!==q);s.joins=s.joins.filter(z=>z!==j)}save()},
+reset:()=>{s=blank();save()}}})();
+document.querySelectorAll('[data-ask]').forEach(a=>a.href=ASK);document.querySelectorAll('[data-book]').forEach(a=>a.href=BRON);document.querySelectorAll('[data-an]').forEach(a=>a.textContent=ASKNAME);
+{const IG='https://www.instagram.com/padeldagestan/',$=i=>document.getElementById(i),d=NEXT&&new Date(NEXT.date+'T23:59:59');
+$('next').innerHTML=d&&d>=new Date()?`<span>Ближайший турнир</span><b>${d.toLocaleDateString('ru',{day:'numeric',month:'long'})}</b><p>${NEXT.name}, ${NEXT.place}</p><a class="btn" target="_blank" rel="noopener" href="${ASK}">Записаться на турнир</a>`:`<span>Ближайший турнир</span><b>Дату скоро объявят</b><a class="btn" target="_blank" rel="noopener" href="${IG}">Следить в Instagram</a>`;
+
+$('soc').innerHTML=LINKS.map((l,i)=>l.url?`<a target="_blank" rel="noopener" href="${l.url}">${l.name}</a>`:`<button type="button" data-i="${i}">${l.name}</button>`).join('');
+$('soc').onclick=e=>{const b=e.target.closest('button');if(b)$('soon').innerHTML=`${LINKS[b.dataset.i].name}: ссылка скоро будет. Пока пишите <a target="_blank" rel="noopener" href="${ASK}">администратору</a>.`};
+$('results').innerHTML=RESULTS.map((t,i)=>`<details${i?'':' open'}><summary><span>${t.name}<small>${t.info}</small></span></summary><ol>${t.places.map((x,k)=>`<li><i>${k+1}</i><span>${x}</span></li>`).join('')}</ol><p class="src">По данным <a target="_blank" rel="noopener" href="${t.url}">${t.src}</a></p></details>`).join('');
+$('places').innerHTML=PLACES.map((p,i)=>`<button type="button" aria-pressed="${!i}"><span class="h">${p.name}</span><small>${p.tag}</small><span>${p.info}${p.photo?`<img src="${p.photo}" alt="Синяя стела клуба Pound4Padel" width="1300" height="867" loading="lazy">`:''}</span></button>`).join('');
+{const B=[...$('places').children],hi=i=>{B.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));document.querySelectorAll('.pin').forEach(p=>p.classList.toggle('v',p.dataset.p===PLACES[i].pin))};B.forEach((b,i)=>b.onclick=()=>hi(i));hi(0)}
+$('press').innerHTML=PRESS.slice(0,3).map(a=>`<a class="nw" target="_blank" rel="noopener" href="${a.url}"><p>${a.from}</p><h3>${a.title}</h3><b>Читать</b></a>`).join('')}
+
+
+{const T=[...document.querySelectorAll('.tabs button')],G=document.querySelectorAll('.court g');
+const pick=i=>{T.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});G.forEach((g,k)=>g.classList.toggle('v',k===i))};
+T.forEach((t,i)=>{t.onclick=()=>pick(i);t.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=(i+d+T.length)%T.length;pick(n);T[n].focus()}}});pick(0)}
+
+{const IG='https://www.instagram.com/padeldagestan/',$=i=>document.getElementById(i),n=new Date(),T=new Date(n.getFullYear(),n.getMonth(),n.getDate()),D=[...Array(Math.round((new Date(T.getFullYear(),T.getMonth()+6,1)-T)/864e5))].map((_,i)=>new Date(T.getFullYear(),T.getMonth(),T.getDate()+i)),
+rub=x=>Math.round(x).toLocaleString('ru').replace(/\s/g,'\u00a0')+'\u00a0₽',hh=x=>String(Math.floor(x)%24).padStart(2,'0')+':'+(x%1?'30':'00'),dl=x=>x.toLocaleDateString('ru',{weekday:'long',day:'numeric',month:'long'}),
+C=PRICES.map(p=>({name:p.name,size:p.size,rows:p.rows,men:p.name.includes('двоих')?2:4,b:p.rows.map(q=>{const [a,z]=q[0].split('–').map(parseFloat);return [a,z>a?z:z+24,+q[1].replace(/\D/g,'')]})})),
+at=(c,h)=>C[c].b.find(q=>h>=q[0]&&h<q[1])[2],cost=(c,h,l)=>{let q=0;for(let t=h;t<h+l;t+=.5)q+=at(c,t)/2;return q};
+const reprice=()=>C.forEach((x,k)=>x.b.forEach((q,j)=>q[2]=BOOK.price(k,j)));reprice();let mute=false;const quiet=f=>{mute=true;f();mute=false};BOOK.on(()=>{if(!mute){reprice();draw();cal()}});
+let cd=0,fi='all';
+const past=(i,h)=>!i&&h<=n.getHours()+n.getMinutes()/60;
+const iso=x=>[x.getFullYear(),x.getMonth()+1,x.getDate()].map(q=>String(q).padStart(2,'0')).join('-'),
+evs=i=>BOOK.events(D[i]).map(q=>[q.kind,q.from,q.to,q.level??null,q.seats??null,q.title,q.price,q]).filter(g=>!past(i,g[1])).sort((a,b)=>a[1]-b[1]),
+fit=g=>fi==='all'||(fi==='new'?g[3]===0:g[0]===fi),list=i=>evs(i).filter(fit),
+form=(k,a,b,d)=>k%10===1&&k%100!==11?a:k%10>1&&k%10<5&&(k%100<11||k%100>14)?b:d;
+const seats=k=>k===0?'Мест нет':`Свободно ${k} ${form(k,'место','места','мест')}`;
+const send=(x,b)=>{if(ASK.includes('wa.me'))b.href=ASK+'?text='+encodeURIComponent(x);const go=y=>{b.closest('.ev1').querySelector('.ok').textContent=y};(navigator.clipboard?navigator.clipboard.writeText(x):Promise.reject()).then(()=>go('Текст заявки уже в сообщении. Если его там нет, вставьте: он скопирован.'),()=>go('Напишите: '+x))};
+const draw=()=>{$('prc').innerHTML=C.map((q,k)=>`<article><h3 class="h">${q.name}</h3><small>${q.size}</small><dl>${q.b.map((b,j)=>`<div><dt>${q.rows[j][0]}</dt><dd>${rub(b[2])}</dd></div>`).join('')}</dl><p>${PRICES[k].note}</p>${PRICES[k].plus?`<ul>${PRICES[k].plus.map((v,j)=>j?`<li>${v}</li>`:`<li><b>${v}</b></li>`).join('')}</ul>`:''}</article>`).join('')};
+const TAG={'игра':'g','занятие':'l','турнир':'t'},MANY={'игра':['игра','игры','игр'],'занятие':['занятие','занятия','занятий'],'турнир':['турнир','турнира','турниров']},mon=k=>D.findIndex(x=>x.getMonth()===(T.getMonth()+k)%12),mi=()=>(D[cd].getMonth()-T.getMonth()+12)%12;
+const cal=()=>{
+$('fi').innerHTML=[['all','Всё'],['new','Для новичков'],['игра','Игры'],['занятие','Занятия'],['турнир','Турниры']].map(([k,q])=>`<button type="button" data-k="${k}" aria-pressed="${k===fi}">${TAG[k]?`<i class="${TAG[k]}"></i>`:''}${q}</button>`).join('');
+const F=new Date(D[cd].getFullYear(),D[cd].getMonth(),1),lead=(F.getDay()+6)%7,size=new Date(F.getFullYear(),F.getMonth()+1,0).getDate();
+$('mt').textContent=F.toLocaleDateString('ru',{month:'long'})+' '+F.getFullYear();$('mp').disabled=!mi();$('mx').disabled=mi()===5;
+$('dg').innerHTML=[...Array(Math.ceil((lead+size)/7)*7).keys()].map(q=>{const x=new Date(F.getFullYear(),F.getMonth(),1-lead+q),i=Math.round((x-T)/864e5),far=x.getMonth()!==F.getMonth();
+if(i<0||!D[i])return `<span class="dp"><b>${x.getDate()}</b></span>`;const L=list(i),K=Object.keys(TAG).map(k=>[k,L.filter(g=>g[0]===k).length]).filter(z=>z[1]);
+return `<button type="button"${far?' class="far"':''} data-i="${i}" aria-pressed="${i===cd}" aria-label="${dl(x)}, ${L.length?L.length+' '+form(L.length,'событие','события','событий'):'событий нет'}"><b>${x.getDate()}<small>${i?far?x.toLocaleDateString('ru',{day:'numeric',month:'short'}).replace(/^\d+\s*/,'').replace('.',''):'':'сегодня'}</small></b>${K.map(([k,z])=>`<span><i class="${TAG[k]}"></i><em>${z} ${form(z,...MANY[k])}</em></span>`).join('')}</button>`}).join('');
+const L=list(cd),x=D[cd],nm=x.toLocaleDateString('ru',{day:'numeric',month:'long'});
+$('day').innerHTML=`<div class="dh"><button type="button" data-s="-1" aria-label="Предыдущий день" ${cd?'':'disabled'}><svg viewBox="0 0 20 20"><path d="M12 5l-5 5 5 5"/></svg></button><h3><small>${cd?x.toLocaleDateString('ru',{weekday:'long'}):'сегодня'}</small><b class="h">${nm}</b></h3><button type="button" data-s="1" aria-label="Следующий день" ${cd<D.length-1?'':'disabled'}><svg viewBox="0 0 20 20"><path d="M8 5l5 5-5 5"/></svg></button></div><div class="evl">`+
+(L.map((g,i)=>`<article class="ev1"><div class="tm">${hh(g[1])}<small>до ${hh(g[2])}</small></div><div><h4><i class="${TAG[g[0]]}"></i>${esc(g[5]||'Игра')}</h4><p>${g[3]===null?'Для всех':LEVELS[g[3]]}${g[0]==='игра'?` · ${rub(cost(0,g[1],g[2]-g[1])/4)} с человека`:g[6]?` · ${rub(g[6])} с человека`:''}</p>${g[4]===null?'':g[0]==='игра'?`<div class="ps">${[0,1,2,3].map(q=>`<u class="${q<4-g[4]?'f':''}"></u>`).join('')}<span>${seats(g[4])}</span></div>`:`<p>${seats(g[4])}</p>`}</div>${g[4]===0?'':`<a class="btn" data-g="${i}" target="_blank" rel="noopener" href="${ASK}">${g[0]==='игра'?'Присоединиться':'Записаться'}</a>`}<p class="ok"></p></article>`).join('')||
+`<div class="no1"><b>${evs(cd).length?'Таких событий в этот день нет':cd||WEEK[x.getDay()]?.length===0?'В этот день событий нет':'На сегодня всё прошло'}</b>${evs(cd).length?'<p>Есть другие, их можно посмотреть.</p><button type="button" class="btn" data-all>Показать все события дня</button>':`<p>Можно взять корт и сыграть своей компанией.</p><a class="btn" data-book target="_blank" rel="noopener" href="${BRON}">Забронировать корт</a>`}</div>`)+'</div>';
+$('day').querySelectorAll('[data-g]').forEach(a=>a.onclick=()=>{const g=L[a.dataset.g];send(`Здравствуйте! Хочу ${g[0]==='игра'?'присоединиться к игре':'записаться: '+g[5].toLowerCase()}, ${dl(x)}, ${hh(g[1])}–${hh(g[2])}${g[3]===null?'':', '+LEVELS[g[3]].toLowerCase()}.`,a);quiet(()=>BOOK.join(g[7]))})};
+$('dg').onclick=e=>{const b=e.target.closest('button');if(!b)return;cd=+b.dataset.i;cal();$('dg').querySelector(`[data-i="${cd}"]`).focus({preventScroll:true});see()};
+const see=()=>{const q=$('day').getBoundingClientRect(),up=q.top<84;if(up||q.top>innerHeight-220)scrollTo({top:scrollY+q.top-(up?92:innerHeight-Math.min(q.height+24,innerWidth<761?300:innerHeight-92)),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})};
+const month=k=>{const a=mon(k),b=k<5?mon(k+1):D.length;cd=a;for(let i=a;i<b;i++)if(list(i).length){cd=i;break}cal()};
+$('mp').onclick=()=>month(mi()-1);$('mx').onclick=()=>month(mi()+1);$('td').onclick=()=>{cd=0;cal()};
+$('fi').onclick=e=>{const b=e.target.closest('button');if(!b)return;fi=b.dataset.k;cal();$('fi').querySelector(`[data-k="${fi}"]`).focus({preventScroll:true})};
+$('day').onclick=e=>{const b=e.target.closest('[data-s]');if(b){const k=b.dataset.s;cd+=+k;cal();const q=$('day').querySelector(`[data-s="${k}"]`);q.disabled||q.focus({preventScroll:true})}else if(e.target.closest('[data-all]')){fi='all';cal()}};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href="#igra"]');if(!a)return;fi=a.dataset.lv?'new':'all';if(!list(cd).length)cd=Math.max(0,D.findIndex((_,i)=>list(i).length));cal()});
+if(!evs(0).length&&WEEK[D[0].getDay()]?.length)cd=1;
+draw();cal();
+$('coaches').innerHTML=COACHES.map(c=>`<article class="coach">${c.photo?`<img src="${c.photo}" alt="${c.name}" loading="lazy">`:'<i class="nof pf"><span>Здесь будет портрет</span></i>'}<div><h3>${c.name}</h3><small>${c.role}</small><details><summary>О тренере</summary><p>${c.info}</p></details><a class="btn" target="_blank" rel="noopener" href="${ASK}">Задать вопрос</a></div></article>`).join('');
+$('ev').innerHTML=EVENTS.map(e=>`<a target="_blank" rel="noopener" href="${ASK}"><i><img src="${e.photo}" alt="" loading="lazy"${e.pos?` style="object-position:${e.pos}"`:''}></i><div><h3>${e.name}</h3><p>${e.info}</p><b>Спросить у администратора</b></div></a>`).join('');
+document.querySelectorAll('[data-tp]').forEach(e=>e.textContent=TRAIN[e.dataset.tp]);
+document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{const r=$(b.dataset.r);r.scrollBy({left:b.dataset.d*(r.children[1].offsetWidth+16),behavior:'smooth'})});
+const H=$('top'),N=$('nav'),M=$('menu'),open=v=>{N.classList.toggle('o',v);M.setAttribute('aria-expanded',v);M.textContent=v?'Закрыть':'Меню';bar()},bar=()=>H.classList.toggle('s',scrollY>innerHeight*.5||N.classList.contains('o'));
+M.onclick=()=>open(!N.classList.contains('o'));N.onclick=()=>open(false);addEventListener('keydown',e=>e.key==='Escape'&&open(false));addEventListener('scroll',bar,{passive:true});bar();
+const L=[...N.children],cur=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting)L.forEach(l=>l.classList.toggle('cur',l.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('section[id]').forEach(x=>cur.observe(x));
+const seen=new Set(),io=new IntersectionObserver(a=>{a.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));$('fl').classList.toggle('v',!seen.size)});io.observe($('hero'));io.observe($('bron'));io.observe(document.querySelector('.last'));io.observe(document.querySelector('footer'))}
+
+{const W=document.getElementById('ckw'),K='padel-cookie',YEAR=31536e6;let memo=null;
+const read=()=>{try{const v=JSON.parse(localStorage.getItem(K));if(v&&Date.now()-v.at<YEAR)memo=v}catch{}return memo};
+const count=()=>{if(!METRIKA||window.ym)return;window.ym=function(){(ym.a=ym.a||[]).push(arguments)};ym.l=Date.now();const e=document.createElement('script');e.async=true;e.src='https://mc.yandex.ru/metrika/tag.js';document.head.append(e);ym(+METRIKA,'init',{clickmap:false,webvisor:false,trackLinks:true})};
+const wipe=()=>{const h=location.hostname.split('.');document.cookie.split(';').map(q=>q.split('=')[0].trim()).filter(q=>/^_ym/.test(q)).forEach(q=>['',...h.map((_,i)=>';domain=.'+h.slice(i).join('.'))].forEach(d=>document.cookie=q+'=;path=/;max-age=0'+d));try{Object.keys(localStorage).filter(q=>/^_ym/.test(q)).forEach(q=>localStorage.removeItem(q))}catch{}};
+const show=on=>{W.hidden=!on;document.body.classList.toggle('ckq',on)};
+W.onclick=e=>{const b=e.target.closest('[data-ck]');if(!b)return;memo={ok:b.dataset.ck==='yes',at:Date.now()};try{localStorage.setItem(K,JSON.stringify(memo))}catch{}show(false);if(memo.ok)count();else{wipe();if(window.ym)location.reload()}};
+document.getElementById('ckset').onclick=()=>{show(true);W.querySelector('button').focus()};
+const v=read();if(v){if(v.ok)count()}else show(true)}
+
+{const B=document.getElementById('docs'),A=[...B.querySelectorAll('article')],ttl=document.title;let y=0;
+B.querySelectorAll('[data-c]').forEach(e=>{const [v,q]=CLUB[e.dataset.c]||['',''];const t=v||'заполнит клуб: '+q;if(!v)e.classList.add('no');if(e.tagName==='DD'){const p=document.createElement('span');p.textContent=t;e.append(p)}else e.textContent=t});
+const go=h=>{const a=A.find(x=>'#'+x.id===h),was=!B.hidden;if(a&&!was)y=scrollY;B.hidden=!a;document.body.classList.toggle('dv',!!a);A.forEach(x=>x.classList.toggle('sh',x===a));B.querySelectorAll('.dn a').forEach(l=>{const on=l.hash===h;l.classList.toggle('sh',on);on?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current')});document.title=a?a.querySelector('h1').textContent+' | '+ttl:ttl;if(a)scrollTo({top:0,behavior:'instant'});return was&&!a};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey)return;const h=a.getAttribute('href');if(h.startsWith('#doc-')){e.preventDefault();if(location.hash!==h)try{history.pushState(null,'',h)}catch{}go(h)}else go(h)},true);
+addEventListener('popstate',()=>{if(go(location.hash))scrollTo({top:y,behavior:'instant'})});
+if(location.hash.startsWith('#doc-'))go(location.hash)}
+if(PANEL){const $=i=>document.getElementById(i),P=$('panel'),F=$('a-f'),f=F.querySelector('form').elements,ttl=document.title,X=new Date();let d=BOOK.iso(X),cur=null,kind='book',y=0;
+const rub=x=>Math.round(x).toLocaleString('ru').replace(/\s/g,'\u00a0')+'\u00a0₽',hh=x=>String(Math.floor(x)%24).padStart(2,'0')+':'+(x%1?'30':'00'),fm=(t,o)=>BOOK.day(t).toLocaleDateString('ru',o),
+KIND={book:'Бронь',игра:'Игра',занятие:'Занятие',турнир:'Турнир',close:'Закрыть корт'},DEL={book:'Отменить бронь',игра:'Убрать игру',занятие:'Убрать занятие',турнир:'Убрать турнир',close:'Открыть корт'},
+LEN=[1,1.5,2,3,4,5,6,8,16],ln=x=>x===16?'Весь день':String(x).replace('.',',')+(x===1?' час':x%1||x<5?' часа':' часов'),
+name=q=>q.kind==='book'?q.name||(q.status==='new'?'Заявка с сайта':'Имя не указано'):q.kind==='close'?q.note||'Корт закрыт':q.title||KIND[q.kind],court=c=>c==='all'?'Все корты':PRICES[c].name;
+const draw=()=>{const L=BOOK.list(BOOK.day(d)),B=L.filter(q=>q.kind==='book'),today=BOOK.iso(X),now=new Date().getHours();
+const near=[...Array(14)].map((_,i)=>BOOK.iso(new Date(X.getFullYear(),X.getMonth(),X.getDate()+i)));
+$('a-dts').innerHTML=near.map((t,i)=>`<button type="button" data-d="${t}" aria-pressed="${t===d}" aria-label="${fm(t,{weekday:'long',day:'numeric',month:'long'})}"><small>${i?i===1?'Завтра':fm(t,{weekday:'short'}):'Сегодня'}</small><b>${+t.slice(8)}</b><small>${fm(t,{month:'short'}).replace('.','')}</small></button>`).join('');
+$('a-dn').textContent=fm(d,{weekday:'long',day:'numeric',month:'long'});$('a-date').value=d;
+const hrs=L.reduce((q,z)=>q+(z.to-z.from)*(z.court==='all'?PRICES.length:1),0),sum=A=>A.reduce((q,z)=>q+BOOK.cost(z.court,z.from,z.to),0),
+due=sum(B.filter(q=>!q.paid&&q.status!=='new'));
+$('a-st').innerHTML=`<span>Занято <b>${String(hrs).replace('.',',')} из ${16*PRICES.length} часов</b></span><span>Брони на <b>${rub(sum(B.filter(q=>q.status!=='new')))}</b></span>${due?`<span>Не оплачено <b>${rub(due)}</b></span>`:''}`;
+const row=h=>Math.round((h-8)*2)+2;
+let g=PRICES.map((p,i)=>`<div class="c" style="grid-area:1/${i+2}">${p.name}</div>`).join('');
+for(let h=8;h<24;h++){const old=d<today||d===today&&h<now?' past':'';g+=`<div class="t" style="grid-area:${row(h)}/1/span 2">${hh(h)}</div>`;PRICES.forEach((p,c)=>{if(!BOOK.busy(BOOK.day(d),c,h))g+=`<button type="button" class="f${old}" data-h="${h}" data-c="${c}" style="grid-area:${row(h)}/${c+2}/span 2" aria-label="${p.name}, ${hh(h)}, свободно. Записать">+</button>`})}
+g+=L.map((q,i)=>`<button type="button" class="k ${q.status==='new'?'new':KIND[q.kind]&&(q.kind==='book'||q.kind==='close')?q.kind:'a-ev'}" data-i="${i}" style="grid-area:${row(q.from)}/${q.court==='all'?2:q.court+2}/span ${Math.round((q.to-q.from)*2)}/span ${q.court==='all'?PRICES.length:1}"><b>${esc(name(q))}</b>${(z=>q.to-q.from<2?`<span>${z[1]==='Не оплачено'?z[1]:z.join(', ')}</span>`:z.map(x=>`<span>${x}</span>`).join(''))([hh(q.from)+'–'+hh(q.to),...(q.kind==='book'&&!q.paid&&q.status!=='new'?['Не оплачено']:q.seats!=null?['мест: '+q.seats]:[])])}</button>`).join('');
+$('a-g').innerHTML=g;
+const W=BOOK.wait();$('a-qt').textContent='Новые заявки'+(W.length?': '+W.length:'');
+$('a-q').innerHTML=W.map(q=>`<div class="a-q"><b>${q.ev?esc(q.title):court(q.court)}</b><span>${fm(q.date,{weekday:'short',day:'numeric',month:'long'})}, ${hh(q.from)}–${hh(q.to)}</span><small>${q.ev?'Просят одно место':rub(BOOK.cost(q.court,q.from,q.to))}. Пришла ${new Date(q.at).toLocaleTimeString('ru',{hour:'2-digit',minute:'2-digit'})}</small><div><button type="button" class="a-b p" data-ok="${q.id}">Подтвердить</button><button type="button" class="a-b" data-no="${q.id}">Отказать</button><button type="button" class="a-b" data-go="${q.date}">Показать день</button></div></div>`).join('')||'<p class="a-e">Новых заявок нет. Когда гость выберет время на сайте, заявка появится здесь.</p>';
+if(!$('a-ps').contains(document.activeElement))$('a-ps').innerHTML=PRICES.map((p,c)=>`<div class="a-p"><h3>${p.name}</h3>${p.rows.map((r,i)=>`<label>${r[0]}, ₽ за час<input type="number" min="0" step="100" inputmode="numeric" data-p="${c}-${i}" value="${BOOK.price(c,i)}"></label>`).join('')}</div>`).join('')};
+const twice=(b,go)=>{b.onclick=()=>{if(b.dataset.y)return go();b.dataset.y=1;const t=b.textContent;b.textContent='Точно? Нажмите ещё раз';setTimeout(()=>{delete b.dataset.y;b.textContent=t},4000)}};
+const show=()=>{F.querySelectorAll('[data-for]').forEach(e=>e.hidden=!e.dataset.for.split(' ').includes(kind));if(cur)$('a-wk').hidden=true;
+$('a-k').innerHTML=Object.entries(KIND).map(([k,v])=>`<button type="button" class="a-b" data-k="${k}" aria-pressed="${k===kind}">${v}</button>`).join('');sum()},
+val=()=>{const from=+f.from.value,c=f.court.value;return {court:c==='all'?c:+c,from,to:from+ +f.len.value}},
+sum=()=>{const q=val();$('a-er').textContent='';$('a-sum').textContent=q.to>24?'':'К оплате '+rub(BOOK.cost(q.court,q.from,q.to))},
+form=(q,neu)=>{cur=neu?null:q;kind=q.kind;const n=q.to-q.from;$('a-ft').textContent=neu?'Новая запись':q.status==='new'?'Заявка с сайта':name(q);
+f.court.innerHTML=PRICES.map((p,i)=>`<option value="${i}">${p.name}</option>`).join('')+'<option value="all">Все корты</option>';
+f.from.innerHTML=[...Array(16)].map((_,i)=>`<option value="${i+8}">${hh(i+8)}</option>`).join('');f.len.innerHTML=[...new Set([...LEN,n])].sort((a,b)=>a-b).map(x=>`<option value="${x}">${ln(x)}</option>`).join('');
+f.level.innerHTML='<option value="">Для всех</option>'+LEVELS.map((x,i)=>`<option value="${i}">${x}</option>`).join('');
+f.date.value=q.date;f.court.value=q.court;f.from.value=q.from;f.len.value=n;f.name.value=q.name||'';f.phone.value=q.phone||'';f.title.value=q.title||'';f.level.value=q.level??'';f.seats.value=q.seats??(neu?3:'');f.price.value=q.price??'';f.note.value=q.note||'';f.paid.checked=!!q.paid;f.weekly.checked=false;
+$('a-del').innerHTML=neu?'':`<button type="button" class="a-b r">${q.series?'Убрать только этот день':DEL[q.kind]}</button>${q.series?'<button type="button" class="a-b r">Убрать во все недели</button>':''}`;
+[...$('a-del').children].forEach((b,i)=>twice(b,()=>{BOOK.del(q,!!i);F.close()}));show();F.showModal()};
+F.querySelector('form').onsubmit=e=>{e.preventDefault();const er=t=>$('a-er').textContent=t,q={...val(),kind,date:f.date.value},num=x=>x.value===''?null:Math.max(0,+x.value);
+if(!q.date)return er('Выберите дату.');if(q.to>24)return er('Клуб закрывается в 00:00. Выберите время пораньше или короче.');
+if(kind==='book'){q.name=f.name.value.trim();q.phone=f.phone.value.trim();q.paid=f.paid.checked;if(!q.name){er('Напишите имя.');return f.name.focus()}}
+else if(kind==='close')q.note=f.note.value.trim();
+else{q.level=f.level.value===''?null:+f.level.value;q.seats=num(f.seats);if(kind!=='игра'){q.title=f.title.value.trim()||KIND[kind];q.price=num(f.price)}else if(q.seats>4)return er('В игре не больше четырёх мест.')}
+if(!cur&&kind!=='book'&&f.weekly.checked)q.weekly=true;
+const z=BOOK.clash(q,cur?.id);if(z)return er(`Корт занят: ${name(z)}, ${fm(z.date,{day:'numeric',month:'long'})}, ${hh(z.from)}–${hh(z.to)}. Выберите другое время.`);
+d=q.date;BOOK.put(q,cur);F.close()};
+f.len.onchange=()=>{if(+f.len.value===16)f.from.value=8;sum()};f.from.onchange=f.court.onchange=sum;
+$('a-k').onclick=e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;if(kind==='турнир'&&!cur)f.court.value='all';show();$('a-k').querySelector('[aria-pressed=true]').focus()};
+F.querySelector('[data-x]').onclick=()=>F.close();
+$('a-g').onclick=e=>{const b=e.target.closest('button');if(!b)return;b.dataset.i?form(BOOK.list(BOOK.day(d))[b.dataset.i]):form({kind:'book',date:d,court:+b.dataset.c,from:+b.dataset.h,to:+b.dataset.h+1},true)};
+$('a-q').onclick=e=>{const q=e.target.dataset;if(q.ok)BOOK.answer(q.ok,true);if(q.no)BOOK.answer(q.no,false);if(q.go){d=q.go;draw()}};
+$('a-dts').onclick=e=>{const b=e.target.closest('button');if(!b)return;const L=$('a-dts').scrollLeft;d=b.dataset.d;draw();$('a-dts').scrollLeft=L;$('a-dts').querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+$('a-date').onchange=e=>{if(e.target.value){d=e.target.value;draw()}};
+$('a-ps').onchange=e=>{const [c,i]=e.target.dataset.p.split('-');if(e.target.value!=='')BOOK.setPrice(c,i,Math.max(0,+e.target.value))};
+$('a-tabs').onclick=e=>{const t=e.target.dataset.t;if(!t)return;[...$('a-tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));$('a-day').hidden=t!=='day';$('a-price').hidden=t!=='price'};
+twice($('a-reset'),()=>BOOK.reset());BOOK.on(()=>P.hidden||draw());
+const go=h=>{const on=h==='#panel',was=!P.hidden;if(on===was)return false;if(on)y=scrollY;P.hidden=!on;document.body.classList.toggle('adm',on);document.title=on?'Панель администратора | '+ttl:ttl;if(on){draw();scrollTo({top:0,behavior:'instant'});$('a-ttl').focus({preventScroll:true})}return was};
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.ctrlKey||e.metaKey)return;const h=a.getAttribute('href');if(h==='#panel'){e.preventDefault();if(location.hash!==h)try{history.pushState(null,'',h)}catch{}}go(h)},true);
+addEventListener('popstate',()=>{if(go(location.hash))scrollTo({top:y,behavior:'instant'})});if(location.hash==='#panel')go('#panel')
+}else document.querySelectorAll('a[href="#panel"]').forEach(a=>a.remove());
+</script>
+</body></html>
